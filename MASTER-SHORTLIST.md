@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)
 
-Last rebuilt 2026-12-10 17:03 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-10 19:04 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 80 total, 6 new overnight
-- Clarion: 96 total, 15 new overnight
+- Clarion: 101 total, 20 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -28,6 +28,7 @@ Last rebuilt 2026-12-10 17:03 UTC. Nothing has been sent to anyone or written to
 | A | [Sukesh Ram](https://www.linkedin.com/in/sukeshram) | Founding Forward Deployed Engineer @ Felicity (AI browser-aut | 11 | 3.5 | Yale University, BS Computer | Exa shows month-less dates (Google 2023-01 to 2026-01, Felicity 2026-01 to now), so the ex |
 | A | [Hunter Fitzgerald](https://linkedin.com/in/fitzgerald-hunter) | Backend Software Engineer @ Regard (NYC clinical AI  | 25 | 5.4 | University of Washington, BS | Self-check: lowered S to A (current Regard role is backend, not customer-facing) |
 | A | [Joseph Engelhart](https://linkedin.com/in/joseph-engelhart) | AI Engineering Lead (founding member, Fo @ Percheron Capital (PE fi | 12 | 5.2 | UT Austin, BS Computer Scien | Started in quant (Walleye 12 months, Manteio 12 months: not sub-year but short) |
+| A | [Yousuf Kidwai](https://linkedin.com/in/yousufkidwai) | Agent Engineer (Healthcare) @ Sierra | 11 | 3.9 | NYU, BS Computer Science (20 | NYU is borderline on the school list |
 | B | [Jake Gurevitch](https://linkedin.com/in/jake-gurevitch-6732a2208) | Enterprise Technical Lead / Forward Depl @ Palantir Technologies | 46 | 3.8 | University of Pennsylvania ( | Lowered from A on self-check: profile location PA and Enterprise Technical Lead title may  |
 | B | [Ellie Copps](https://linkedin.com/in/ellie-copps) | Forward Deployed Software Engineer @ Palantir Technologies | 15 | 3.4 | Middlebury College (BA Physi | Middlebury is not a target school and the degree is physics with a CS minor; external-cust |
 | B | [Jessica F](https://linkedin.com/in/jfang707) | Software Engineer @ Ramp | 17 | 6.7 | MIT (BS Computer Science) | Lowered from A on self-check: NYC not confirmed, ~7 |
@@ -36,6 +37,10 @@ Last rebuilt 2026-12-10 17:03 UTC. Nothing has been sent to anyone or written to
 | B | [Kayla Moore](https://www.linkedin.com/in/kayla-moore) | Senior Software Engineer @ Paradigm Health (acquire | 11 | 6.4 | Virginia Tech, BS Computer S | School is not on the top list, so the excellence signal rests on Flatiron plus a US intell |
 | B | [Coby Goldstein](https://linkedin.com/in/coby-goldstein-921a4190) | Forward Deployed Engineer @ Privy (wallet infrastruc | 27 | 5.3 | Vanderbilt University, BS Co | Self-check: lowered A to B (about 6 |
 | B | [Miles Boxer](https://linkedin.com/in/milesboxer) | Deployed Intelligence Solutions Engineer @ Basis (AI agents for acc | 12 | 4.4 | Duke University, BS Computer | Self-check: lowered A to B (AWS SA plus SE; hands-on production coding unconfirmed) |
+| B | [Charity Quinn](https://linkedin.com/in/charity-quinn) | Deployed Engineer (previously Founding A @ Cognition | 9 | 4.9 | Georgia Tech MS Computer Sci | Self-check: lowered A to B (last two roles about 1 yr and 9 mo; Cognition comp) |
+| B | [Derek Wu](https://linkedin.com/in/derekwu35) | Deployed Engineer @ Cognition | 7 | 4.8 | UT Austin McCombs BBA MIS +  | His degree is business/MIS, not a CS degree |
+| B | [Brandon Kates](https://linkedin.com/in/brandonkates) | Founding Forward Deployed Engineer @ CoreWeave | 10 | 5.2 | Cornell MEng CS (2019); Corn | Unexplained gap of about 15 months (Nov 2023 to Feb 2025) |
+| B | [Sarah H. (Sarah Herman)](https://linkedin.com/in/sarah-herman-upenn) | Agent Engineer @ Sierra | 6 | 6.4 | UPenn BAS Computer Science + | She has about 6 |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
@@ -69,4 +74,9 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Clarion: Gecko/Ramp/Verily/Flatiron alumni, Tennr (Goldstein and Sabnis were already excluded), NYC healthcare AI. Adds: Sukesh Ram (A, founding FDE at Felicity, ex-Google 3 yrs, Yale; profile fetched and confirmed) and Kayla Moore (B, Paradigm Health via Flatiron Clinical Pipe acquisition, EHR/FHIR client integrations; Virginia Tech, about 5 yrs FT). Cut on self-check: Fardeem Munir (no customer-facing evidence).
   - Re-checks: Ellie Copps, Jessica F and Daniel Guillen all still in role and pass. No removals.
   - Next: Varick: ex-C3 AI/Palantir FDEs at SF insurance and logistics agent startups, recent (2026) acquisitions' engineers (Onyx-style) open to moves. Clarion: Courier Health, Silna, Amperos, Fortuna Health engineers; ex-Epic engineers at NYC AI startups. Re-check Mohak Jain, Connor Hazen, Sukesh Ram next.
+- 2026-12-10 16:59 UTC, run 6:
+  - Varick: ex-C3/Palantir at insurance/logistics AI (nothing new), 2025-26 acquisitions (Windsurf to Cognition was the best vein), Sierra/Decagon/Cognition/Harvey/Glean/Hebbia. Adds: Alexander Baker (A, Cognition Delta Engineer, ex-Windsurf deployed eng, ex-C3 AI SE 3.6 yrs, USC; profile fetched), Vanessa Salas (lowered A to B: data-eng background, 6-mo Pinecone stint), Denise Szeto (B, Sierra agent engineer 10 mo, ex-Roblox, 9.5 yrs).
+  - Clarion: NYC healthcare AI (Courier, Silna, Amperos, Fortuna, Anterior), ex-Epic in NYC, NYC FDEs outside healthcare. Adds: Hunter Fitzgerald (lowered S to A: ex-Epic SWE lead with customer work, now Regard backend), Joseph Engelhart (A, ex-Palantir FDE/Tech Lead NYC, now AI eng lead at Percheron), Coby Goldstein (lowered A to B: ~6.7 yrs, Booz Allen, now Privy/Stripe FDE), Miles Boxer (lowered A to B: Basis SE, ex-AWS SA, coding unconfirmed). Cut: John Weingart (no external customer work), Danielle Saypoff (now a manager, CogSci, coding unclear).
+  - Re-checks: Mohak Jain and Connor Hazen still at Gecko, pass. No removals.
+  - Next: Varick: more Windsurf/Cognition deployed engineers and other acquired-startup FDE teams. Clarion: ex-Epic NYC leavers to revisit in spring 2027 (Matthew Shenkman, Yash Ramchandani, Shaheer Khan, Tejas Ambravan); try NYC Stripe/Privy and Basis deployment teams. Re-check Justin Barlas, Richard Mu, Ben Wolz next.
 
