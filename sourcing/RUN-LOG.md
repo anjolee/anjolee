@@ -6,3 +6,8 @@
   - Clarion: searched ideal companies NYC (Yolanda Zhao, Ramp, B), NYC healthcare tech (nothing direct) and NYC AI agent startups (Ben Wolz, Poetic, S; Matthew Ho, Extend, ex-Epic, lowered S to A).
   - Re-check: no earlier overnight adds yet.
   - Next: Clarion NYC Palantir healthcare FDEs not yet evaluated (e.g. Jake Gurevitch); Rogo near-misses (Octavien Han, Martin Hito) if customer-facing evidence turns up; Varick Bay Area FDEs at Series B-D vertical AI (legal, fintech, logistics) and ex-Stripe/Plaid solutions engineers now in applied AI.
+- 2026-12-10 08:59 UTC, run 2:
+  - Varick: SF vertical AI (legal, fintech, logistics, construction) gave 1: Abel Joseph (Google FDE, ex-FDE #1 at Vooma, Waterloo, B, US work auth unclear). Ex-Stripe/Plaid/Twilio SEs now in applied AI: nothing. Dropped Taher Poonawala (HappyRobot rocket ship, ex-PM, work auth unclear).
+  - Clarion: Palantir healthcare NYC gave Justin Barlas (A, Brown, ex-Verily, now FDE at Lightswitch), Jake Gurevitch (lowered A to B: PA location, lead title comp risk), Ellie Copps (B, Palantir, ex-Roivant LLM apps). Rogo near-misses both fail (no external-customer work). Epic/Cerner alumni: nothing new.
+  - Re-checks: Richard Mu, Matthew Ho, Ben Wolz pass. Removed Yolanda Zhao (over experience cap) and Alan Zhang (thin agent evidence plus short stint).
+  - Next: Varick: Bay Area ex-Palantir/ex-Scale FDEs now at Series A-C agent cos; Berkeley/Stanford grads 2016-2021 at agent startups with "solutions" titles. Clarion: NYC fintech-infra FDEs (Modern Treasury, Unit, Alloy, Column), NYC Databricks/Snowflake resident engineers with healthcare clients.
