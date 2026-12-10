@@ -1,17 +1,17 @@
 # Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)
 
-Last rebuilt 2026-12-10 09:03 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-10 11:03 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 76 total, 2 new overnight
-- Clarion: 86 total, 5 new overnight
-- Removed on re-check: 2
+- Clarion: 87 total, 6 new overnight
+- Removed on re-check: 3
 
 ## Varick: new overnight
 
 | Tier | Name | Current | Mo | Yrs | School | Main risk |
 |---|---|---|---|---|---|---|
 | A | [Richard Mu](https://linkedin.com/in/rmu316) | Senior Software Engineer @ Commure | 18 | 7.8 | USC (BS/MS) | Fractal is analytics consulting (not Big-4, but services-flavored) |
-| B | [Abel Joseph](https://linkedin.com/in/abel-joseph) | Forward Deployed Engineer @ Google | 11 | 5 | University of Waterloo (Biom | Likely Canadian (Waterloo, Toronto consulting), so US work authorization is unclear (may b |
+| B | [Jessica Zhu](https://www.linkedin.com/in/hi-im-jessica-zhu) | Founding Engineer @ Netic (AI agents for ess | 17 | 5.6 | MIT (BS CS 2020, MEng 2021) | Customer-facing history is thin: mostly internal SWE at Scale, only a 3-month onsite custo |
 
 ## Clarion: new overnight
 
@@ -22,6 +22,7 @@ Last rebuilt 2026-12-10 09:03 UTC. Nothing has been sent to anyone or written to
 | A | [Justin Barlas](https://linkedin.com/in/jbarlas1) | Forward Deployed Engineer @ Lightswitch (NYC propert | 11 | 3.9 | Brown University (Sc.B. Appl | Every date on the profile is a January, so dates may be rounded; Palantir account not name |
 | B | [Jake Gurevitch](https://linkedin.com/in/jake-gurevitch-6732a2208) | Enterprise Technical Lead / Forward Depl @ Palantir Technologies | 46 | 3.8 | University of Pennsylvania ( | Lowered from A on self-check: profile location PA and Enterprise Technical Lead title may  |
 | B | [Ellie Copps](https://linkedin.com/in/ellie-copps) | Forward Deployed Software Engineer @ Palantir Technologies | 15 | 3.4 | Middlebury College (BA Physi | Middlebury is not a target school and the degree is physics with a CS minor; external-cust |
+| B | [Jessica F](https://linkedin.com/in/jfang707) | Software Engineer @ Ramp | 17 | 6.7 | MIT (BS Computer Science) | Lowered from A on self-check: NYC not confirmed, ~7 |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
@@ -40,4 +41,9 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Clarion: Palantir healthcare NYC gave Justin Barlas (A, Brown, ex-Verily, now FDE at Lightswitch), Jake Gurevitch (lowered A to B: PA location, lead title comp risk), Ellie Copps (B, Palantir, ex-Roivant LLM apps). Rogo near-misses both fail (no external-customer work). Epic/Cerner alumni: nothing new.
   - Re-checks: Richard Mu, Matthew Ho, Ben Wolz pass. Removed Yolanda Zhao (over experience cap) and Alan Zhang (thin agent evidence plus short stint).
   - Next: Varick: Bay Area ex-Palantir/ex-Scale FDEs now at Series A-C agent cos; Berkeley/Stanford grads 2016-2021 at agent startups with "solutions" titles. Clarion: NYC fintech-infra FDEs (Modern Treasury, Unit, Alloy, Column), NYC Databricks/Snowflake resident engineers with healthcare clients.
+- 2026-12-10 10:59 UTC, run 3:
+  - Varick: ex-Palantir/Scale FDEs at Series A-C agent cos gave Jessica Zhu (Netic founding engineer, MIT, ex-Scale GenAI, B; thin customer-facing history). Top-school SE/SA/customer engineers at agent startups: nothing.
+  - Clarion: fintech infra NYC gave Jessica F (MIT, 5 yrs Palantir FDE NYC, now Ramp; lowered A to B: NYC unconfirmed, comp). Cut on self-check: Shane Lavezzo (current founder), Erik Mucollari (Deloitte background), Joseph Kaiser (TPM, no longer coding). Databricks/Snowflake healthcare: nothing. NYC healthcare AI startups: nothing kept.
+  - Re-checks: Jake Gurevitch profile now says Wynnewood, PA (kept B with flag). Removed Abel Joseph (no US work-auth signal).
+  - Next: Varick: Bay Area AI agent cos founded 2022-23 now at Series B (Glean-adjacent, Writer, Sema4, Crew, Moveworks) with 9+ mo deployment staff; ex-Retool/Vercel solutions engineers now building agents. Clarion: NYC Series B-D startups on HM list (Tennr, Vooma, Probook) staff and alumni; Cornell Tech/Columbia MS grads 2019-2022 at NYC agent cos.
 
