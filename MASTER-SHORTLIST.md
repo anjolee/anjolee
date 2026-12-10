@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)
 
-Last rebuilt 2026-12-10 19:04 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-10 21:03 UTC. Nothing has been sent to anyone or written to Paraform.
 
-- Varick: 80 total, 6 new overnight
-- Clarion: 100 total, 19 new overnight
+- Varick: 82 total, 8 new overnight
+- Clarion: 103 total, 22 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -16,6 +16,8 @@ Last rebuilt 2026-12-10 19:04 UTC. Nothing has been sent to anyone or written to
 | B | [Justin Tahara](https://linkedin.com/in/justintahara) | Founding Infrastructure Engineer (also o @ Onyx (open-source enterp | 17 | 5.5 | UC San Diego | Infra-heavy and not a pure agent builder |
 | B | [Vanessa Salas](https://linkedin.com/in/vanessa-salas) | Deployed Engineer @ Cognition (joined via Wi | 15 | 7 | UC Berkeley (BS EECS; Regent | Self-check: lowered A to B (data engineering background, 6-month Pinecone stint) |
 | B | [Denise Szeto](https://linkedin.com/in/deniseszeto) | Agent Engineer (Senior) @ Sierra | 10 | 9.5 | UC Berkeley (BA Computer Sci | Client-facing and agent work is only 10 months; before that a pure internal SWE |
+| B | [Brian L.](https://linkedin.com/in/brianlee1597) | Figuring it out - Stealth Mode (previous @ Stealth (ex-Snowflake) | 2 | 3.4 | Columbia University, BA Comp | Current stealth entry is only 2 months and may mean founder intent |
+| B | [Tina Xia](https://linkedin.com/in/tina-xia) | Agent Development @ Sierra | 23 | 4 | Duke University, BS Data Sci | Sierra 'Agent Development' covers both agent engineers and non-coding agent strategists, a |
 
 ## Clarion: new overnight
 
@@ -29,6 +31,7 @@ Last rebuilt 2026-12-10 19:04 UTC. Nothing has been sent to anyone or written to
 | A | [Hunter Fitzgerald](https://linkedin.com/in/fitzgerald-hunter) | Backend Software Engineer @ Regard (NYC clinical AI  | 25 | 5.4 | University of Washington, BS | Self-check: lowered S to A (current Regard role is backend, not customer-facing) |
 | A | [Joseph Engelhart](https://linkedin.com/in/joseph-engelhart) | AI Engineering Lead (founding member, Fo @ Percheron Capital (PE fi | 12 | 5.2 | UT Austin, BS Computer Scien | Started in quant (Walleye 12 months, Manteio 12 months: not sub-year but short) |
 | A | [Yousuf Kidwai](https://linkedin.com/in/yousufkidwai) | Agent Engineer (Healthcare) @ Sierra | 11 | 3.9 | NYU, BS Computer Science (20 | NYU is borderline on the school list |
+| A | [Alexis Soto](https://linkedin.com/in/alexisbsoto) | Forward Deployed Engineer @ Actively (AI agents for  | 9 | 5.0 | Carnegie Mellon University,  | No healthcare |
 | B | [Jake Gurevitch](https://linkedin.com/in/jake-gurevitch-6732a2208) | Enterprise Technical Lead / Forward Depl @ Palantir Technologies | 46 | 3.8 | University of Pennsylvania ( | Lowered from A on self-check: profile location PA and Enterprise Technical Lead title may  |
 | B | [Ellie Copps](https://linkedin.com/in/ellie-copps) | Forward Deployed Software Engineer @ Palantir Technologies | 15 | 3.4 | Middlebury College (BA Physi | Middlebury is not a target school and the degree is physics with a CS minor; external-cust |
 | B | [Jessica F](https://linkedin.com/in/jfang707) | Software Engineer @ Ramp | 17 | 6.7 | MIT (BS Computer Science) | Lowered from A on self-check: NYC not confirmed, ~7 |
@@ -40,6 +43,8 @@ Last rebuilt 2026-12-10 19:04 UTC. Nothing has been sent to anyone or written to
 | B | [Charity Quinn](https://linkedin.com/in/charity-quinn) | Deployed Engineer (previously Founding A @ Cognition | 9 | 4.9 | Georgia Tech MS Computer Sci | Self-check: lowered A to B (last two roles about 1 yr and 9 mo; Cognition comp) |
 | B | [Derek Wu](https://linkedin.com/in/derekwu35) | Deployed Engineer @ Cognition | 7 | 4.8 | UT Austin McCombs BBA MIS +  | His degree is business/MIS, not a CS degree |
 | B | [Brandon Kates](https://linkedin.com/in/brandonkates) | Founding Forward Deployed Engineer @ CoreWeave | 10 | 5.2 | Cornell MEng CS (2019); Corn | Unexplained gap of about 15 months (Nov 2023 to Feb 2025) |
+| B | [Chotoo Amin](https://linkedin.com/in/chotoo-amin-51b3b91b8) | Forward Deployed/AI Engineer @ Rovi Health (YC F25) | 9 | 3.4 | Brown University, BS Applied | Self-check: lowered A to B (~3 |
+| B | [Jake Klaristenfeld](https://linkedin.com/in/jake-klaristenfeld) | Senior FDE, Applied AI @ Tenex (AI transformation | 6 | 3.4 | University of Michigan, BSE  | Started at Tenex in Jun 2026, so exactly at the 6-month floor, and was just promoted to Se |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
