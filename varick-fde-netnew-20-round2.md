@@ -2,7 +2,7 @@
 
 None appear on Varick v1, v2 or the first net-new 20. No current or past Anthropic, no current OpenAI.
 
-A = 8, B = 12. Five are NYC relocators with SF ties.
+A = 7, B = 13. Five are NYC relocators with SF ties.
 
 | # | Tier | Name | Current | Mo | Yrs | School | SF | Main risk |
 |---|---|---|---|---|---|---|---|---|
