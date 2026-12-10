@@ -3,7 +3,7 @@
 Last rebuilt 2026-12-10 19:04 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 80 total, 6 new overnight
-- Clarion: 101 total, 20 new overnight
+- Clarion: 100 total, 19 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -40,7 +40,6 @@ Last rebuilt 2026-12-10 19:04 UTC. Nothing has been sent to anyone or written to
 | B | [Charity Quinn](https://linkedin.com/in/charity-quinn) | Deployed Engineer (previously Founding A @ Cognition | 9 | 4.9 | Georgia Tech MS Computer Sci | Self-check: lowered A to B (last two roles about 1 yr and 9 mo; Cognition comp) |
 | B | [Derek Wu](https://linkedin.com/in/derekwu35) | Deployed Engineer @ Cognition | 7 | 4.8 | UT Austin McCombs BBA MIS +  | His degree is business/MIS, not a CS degree |
 | B | [Brandon Kates](https://linkedin.com/in/brandonkates) | Founding Forward Deployed Engineer @ CoreWeave | 10 | 5.2 | Cornell MEng CS (2019); Corn | Unexplained gap of about 15 months (Nov 2023 to Feb 2025) |
-| B | [Sarah H. (Sarah Herman)](https://linkedin.com/in/sarah-herman-upenn) | Agent Engineer @ Sierra | 6 | 6.4 | UPenn BAS Computer Science + | She has about 6 |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
@@ -79,4 +78,9 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Clarion: NYC healthcare AI (Courier, Silna, Amperos, Fortuna, Anterior), ex-Epic in NYC, NYC FDEs outside healthcare. Adds: Hunter Fitzgerald (lowered S to A: ex-Epic SWE lead with customer work, now Regard backend), Joseph Engelhart (A, ex-Palantir FDE/Tech Lead NYC, now AI eng lead at Percheron), Coby Goldstein (lowered A to B: ~6.7 yrs, Booz Allen, now Privy/Stripe FDE), Miles Boxer (lowered A to B: Basis SE, ex-AWS SA, coding unconfirmed). Cut: John Weingart (no external customer work), Danielle Saypoff (now a manager, CogSci, coding unclear).
   - Re-checks: Mohak Jain and Connor Hazen still at Gecko, pass. No removals.
   - Next: Varick: more Windsurf/Cognition deployed engineers and other acquired-startup FDE teams. Clarion: ex-Epic NYC leavers to revisit in spring 2027 (Matthew Shenkman, Yash Ramchandani, Shaheer Khan, Tejas Ambravan); try NYC Stripe/Privy and Basis deployment teams. Re-check Justin Barlas, Richard Mu, Ben Wolz next.
+- 2026-12-10 18:59 UTC, run 7:
+  - Varick: acquired AI startups, dev-tool/agent infra (LangChain, Braintrust, Arize, Temporal, Fireworks, Together, Baseten, W&B), ex-Databricks/Snowflake (light). 0 adds. Cut on self-check: Austin Rowland (Postman FDE, ~2.3 yrs technical FT, below senior bar), Chaz Beauchamp (ex-Ranger lead FDE, ~1.3 yrs technical, between roles), Nicholas Broad (Together AI TAM under sales, no agent evidence).
+  - Clarion: NYC FDE/agent engineers at Sierra, Decagon, Cognition, Glean, Writer, Clay, Hex, Retool, Vercel; ex-Stripe/Datadog SEs; Columbia/Cornell Tech/NYU grads. Adds: Yousuf Kidwai (A, Sierra healthcare agent engineer NYC, ex-Tesla Sr SWE, NYU; profile fetched), Charity Quinn (lowered A to B: Cognition, ex-Retool #1 SE, ex-Capital One; ~1-yr hops), Derek Wu (B, Cognition deployed eng, ex-Vercel SA; non-CS degree), Brandon Kates (B, CoreWeave founding FDE, ex-C3 AI FDE, Cornell MEng; 15-mo gap). Cut: Matthew Tang (under 3 yrs, ML background), Sarah Herman (just joined Sierra, 6.4 yrs). Ignored embedded AI instructions in two profiles (Tom Deaney, Derek Wu); Deaney rejected as current Anthropic.
+  - Re-checks: Ben Wolz, Justin Barlas, Richard Mu all still in role and pass. No removals.
+  - Next: Varick pool is close to exhausted at the senior bar; try developer platforms adding agent products (Postman-style) for 5+ yr engineers, and testing-agent startups. Clarion: revisit Q1 2027 recent joiners (Tyler Hong, Ariel Skye Levy, Aliqyan T., Garret Andreine). Re-check Ellie Copps, Jessica F, Daniel Guillen again in a later run.
 
