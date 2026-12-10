@@ -675,3 +675,34 @@ Nikhil Priyatham | (in exclude.txt)
 Mohak Jain | mohak-jain
 Christopher Connor Hazen | connor-hazen
 Daniel Guillen | daniel-guillen
+Sukesh Ram | https://www.linkedin.com/in/sukeshram
+Kayla Moore | https://www.linkedin.com/in/kayla-moore
+Fardeem Munir | https://www.linkedin.com/in/fardeem
+Joshua Goldstein | https://linkedin.com/in/jagoldstein
+Sunil Sabnis | https://linkedin.com/in/sunilsabnis
+Andrew Takais | https://www.linkedin.com/in/andrew-takais
+Anant Khattar | https://www.linkedin.com/in/anant-khattar
+Daniel Guillen | https://linkedin.com/in/daniel-guillen
+Gabe Klee | https://linkedin.com/in/gabeklee
+Kush Changela / Daniel Levi-Minzi / Ian Kennedy / George Tucker / Riya K. / Daniel Gallups | 
+Mohak Jain | https://linkedin.com/in/mohak-jain
+Justin Barlas | https://linkedin.com/in/jbarlas1
+Sreeraj M. | https://linkedin.com/in/sreerajmarar
+Antony Tahan | https://linkedin.com/in/antonytahan
+Patrick Donohoe | https://linkedin.com/in/patrick-j-donohoe
+Vanessa Wong | https://linkedin.com/in/vanessa-wong-725175128
+Jennifer Yip | https://linkedin.com/in/jennifer-yip
+Mehak Sharma | https://linkedin.com/in/mehak-sharma
+Phoebe Lu | https://linkedin.com/in/phoebe-yumin-lu
+Elie Farah | https://linkedin.com/in/eliefarah2019
+Garret Andreine | https://linkedin.com/in/garretandreine
+Ben Schulman | https://linkedin.com/in/ben-schulman
+Adam Gluck | https://linkedin.com/in/adam-gluck
+Ammar Chishti | https://linkedin.com/in/ammarchishti
+Snehit Vaddi | https://linkedin.com/in/snehitvaddi
+Hashir S. | https://linkedin.com/in/hashirsafdar
+Steven Jiang / Vincent Le / Andrew Stein / Rosh Ho / Daniel Joo / Nikhil Pilli / Liz Loeher / Joshua Sherman / Shreyas Lad / Michael Eliot / Nikhil Priyatham / Lachlan Pham / Bilal Daqqah / Josh W. / Ryan Alamo / Alex Chung / Nabeel Chhatriwala / Dominik Ondusko | 
+Rafael Jacobovitz | https://linkedin.com/in/rafael-jacobovitz
+Clay Ostroff | https://linkedin.com/in/clay-ostroff
+Chase Zimmerman | https://linkedin.com/in/chasezimmy
+Eric Littman | https://linkedin.com/in/eric-littman

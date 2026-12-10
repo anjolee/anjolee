@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)
 
-Last rebuilt 2026-12-10 13:03 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-10 15:03 UTC. Nothing has been sent to anyone or written to Paraform.
 
-- Varick: 75 total, 1 new overnight
-- Clarion: 90 total, 9 new overnight
+- Varick: 77 total, 3 new overnight
+- Clarion: 92 total, 11 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -11,6 +11,8 @@ Last rebuilt 2026-12-10 13:03 UTC. Nothing has been sent to anyone or written to
 | Tier | Name | Current | Mo | Yrs | School | Main risk |
 |---|---|---|---|---|---|---|
 | A | [Richard Mu](https://linkedin.com/in/rmu316) | Senior Software Engineer @ Commure | 18 | 7.8 | USC (BS/MS) | Fractal is analytics consulting (not Big-4, but services-flavored) |
+| B | [Andrew Jeffers](https://linkedin.com/in/andrew-jeffers999) | Forward Deployed Engineer @ FurtherAI (insurance AI  | 10 | 4.3 | Georgia Tech BS CS (Highest  | No role descriptions, so LLM/agent depth is inferred from company products |
+| B | [Justin Tahara](https://linkedin.com/in/justintahara) | Founding Infrastructure Engineer (also o @ Onyx (open-source enterp | 17 | 5.5 | UC San Diego | Infra-heavy and not a pure agent builder |
 
 ## Clarion: new overnight
 
@@ -20,11 +22,13 @@ Last rebuilt 2026-12-10 13:03 UTC. Nothing has been sent to anyone or written to
 | A | [Matthew Ho](https://linkedin.com/in/matthewsiuyinho) | Forward Deployed Engineer (founding FDE) @ Extend (NYC AI document- | 8 | 6.7 | Columbia University (MS Comp | Lowered from S on self-check: Merge years were support-leaning |
 | A | [Justin Barlas](https://linkedin.com/in/jbarlas1) | Forward Deployed Engineer @ Lightswitch (NYC propert | 11 | 3.9 | Brown University (Sc.B. Appl | Every date on the profile is a January, so dates may be rounded; Palantir account not name |
 | A | [Mohak Jain](https://linkedin.com/in/mohak-jain) | Forward Deployed Engineer (Agents Lead) @ Gecko Robotics | 22 | 4.5 | UC Berkeley, BS EECS + Bioen | Lowered from S on self-check: "Lead" title may push comp; confirm the listed co-founder ro |
+| A | [Sukesh Ram](https://www.linkedin.com/in/sukeshram) | Founding Forward Deployed Engineer @ Felicity (AI browser-aut | 11 | 3.5 | Yale University, BS Computer | Exa shows month-less dates (Google 2023-01 to 2026-01, Felicity 2026-01 to now), so the ex |
 | B | [Jake Gurevitch](https://linkedin.com/in/jake-gurevitch-6732a2208) | Enterprise Technical Lead / Forward Depl @ Palantir Technologies | 46 | 3.8 | University of Pennsylvania ( | Lowered from A on self-check: profile location PA and Enterprise Technical Lead title may  |
 | B | [Ellie Copps](https://linkedin.com/in/ellie-copps) | Forward Deployed Software Engineer @ Palantir Technologies | 15 | 3.4 | Middlebury College (BA Physi | Middlebury is not a target school and the degree is physics with a CS minor; external-cust |
 | B | [Jessica F](https://linkedin.com/in/jfang707) | Software Engineer @ Ramp | 17 | 6.7 | MIT (BS Computer Science) | Lowered from A on self-check: NYC not confirmed, ~7 |
 | B | [Christopher Connor Hazen](https://linkedin.com/in/connor-hazen) | Forward Deployed Engineer Lead @ Gecko Robotics | 18 | 5.4 | Duke, BS Computer Science/St | Lowered from A on self-check: lead title comp risk, Jan-Jun 2025 gap, no TypeScript listed |
 | B | [Daniel Guillen](https://linkedin.com/in/daniel-guillen) | Founding Software Engineer @ Tennr | 42 | 4.25 | Stanford, BS CS (2021) + MS  | Lowered from A on self-check: customer-facing work (a Clarion dealbreaker) not shown on pr |
+| B | [Kayla Moore](https://www.linkedin.com/in/kayla-moore) | Senior Software Engineer @ Paradigm Health (acquire | 11 | 6.4 | Virginia Tech, BS Computer S | School is not on the top list, so the excellence signal rests on Flatiron plus a US intell |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 

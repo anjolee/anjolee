@@ -831,3 +831,72 @@ Alex Sjoman | pasjoman
 Jared Thompson | jthompson222
 Steven Baum | steven-baum-088b848b
 Jay Lowe | jay-lowe-a21075163
+Andrew Jeffers | https://linkedin.com/in/andrew-jeffers999
+Justin Tahara | https://linkedin.com/in/justintahara
+Ruchika Dongre | https://linkedin.com/in/ruchika-dongre
+Brian Serrata | https://linkedin.com/in/brian-d-serrata
+Grant Spellman | https://linkedin.com/in/grant-spellman
+Bernard Yap | https://linkedin.com/in/bernard-yap
+Grant Skaggs | https://linkedin.com/in/gskaggs
+William L. | https://linkedin.com/in/williamlooo
+Ashvin Bondada | https://linkedin.com/in/ashvinbondada
+Jamison Lahman | https://linkedin.com/in/jamison-lahman
+Rohit Sharma | https://linkedin.com/in/rohitsharma1013
+Tyler Loke-McGraw | https://linkedin.com/in/tylermcgraw
+Carter Levinson | https://linkedin.com/in/carter-levinson
+Sumi K. | https://linkedin.com/in/sumi-k-1823a8156
+Shervil Patel | https://linkedin.com/in/shervil
+Nicholas Gonzalez Pagliere | https://linkedin.com/in/nicholas-gonzalez-pagliere
+Yvette Copeland | https://linkedin.com/in/yvette-copeland
+Dakota Heredia | https://linkedin.com/in/dakh
+Arjav Desai | 
+Derek Huang | 
+Anshul Sanamvenkata | 
+Sameer Zahid | 
+Shamli Ingole | 
+Noshitha Juttu | 
+Eric M. | https://linkedin.com/in/eric-montelongo7
+Luke Metro | 
+Adam S. | https://linkedin.com/in/adamrash
+Kabir Jolly | 
+Josh W. | 
+Ajinkya Bari | 
+Nelson Wang | 
+Zixi Jiang | 
+Christopher Seewald | 
+Somil Vinod | 
+Jesse Dhillon | 
+Kevin Bai | 
+Samir Walji | 
+Ryan Clark | 
+Joseph Mathew | 
+Albert C. | 
+Jasper den Otter | 
+Andrew Buie | 
+Puru Pahuja | 
+Thomas Baker | 
+Theodore Otzenberger | 
+Arvind Pereira | 
+Young Guo | 
+Deepak Menghani | https://linkedin.com/in/deepaktmenghani
+Ajit Singh | 
+Jack Gaul | 
+Sreeraj M. | 
+Tristan Burke | 
+Sahil Arora | 
+Christopher Holve | 
+William C. | 
+Rahul Mohankumar | 
+Sarafina Smith | 
+Isaac Gateño | 
+Jordan Waclav | 
+Edward Wu | 
+Christian Okokhere | 
+Tanner Hillison | 
+Andrew Menendez / Karl H. / Shantanu Parte / Riebeeck van Niekerk | 
+Anastasia Chueva | 
+Vishnu D. | 
+Mike Schoder | 
+Kenta Tomura | 
+Thu Nguyen | 
+Already in exclude.txt (skipped) | 
