@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)
 
-Last rebuilt 2026-12-10 21:03 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-10 23:03 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 82 total, 8 new overnight
-- Clarion: 103 total, 22 new overnight
+- Clarion: 107 total, 26 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -45,6 +45,10 @@ Last rebuilt 2026-12-10 21:03 UTC. Nothing has been sent to anyone or written to
 | B | [Brandon Kates](https://linkedin.com/in/brandonkates) | Founding Forward Deployed Engineer @ CoreWeave | 10 | 5.2 | Cornell MEng CS (2019); Corn | Unexplained gap of about 15 months (Nov 2023 to Feb 2025) |
 | B | [Chotoo Amin](https://linkedin.com/in/chotoo-amin-51b3b91b8) | Forward Deployed/AI Engineer @ Rovi Health (YC F25) | 9 | 3.4 | Brown University, BS Applied | Self-check: lowered A to B (~3 |
 | B | [Jake Klaristenfeld](https://linkedin.com/in/jake-klaristenfeld) | Senior FDE, Applied AI @ Tenex (AI transformation | 6 | 3.4 | University of Michigan, BSE  | Started at Tenex in Jun 2026, so exactly at the 6-month floor, and was just promoted to Se |
+| B | [Patrick Barron](https://linkedin.com/in/patrick-barron-6135b413b) | Software Engineer II @ Headway | 13 | 6.3 | University of Michigan (Comp | Self-check: lowered A to B (~6 |
+| B | [Mark Ozdemir](https://linkedin.com/in/markozdemir) | Forward Deployed Engineer @ Norm (legal AI, $256M ra | 12 | 5.5 | Columbia University (BS Comp | Self-check: lowered A to B (8-mo ClaimsHero stint right before Norm; profile shows ~8 yrs  |
+| B | [Hemanth Yakkali](https://linkedin.com/in/hyakkali) | Senior Software Engineer @ Headway | 16 | 6.3 | Duke University (BS Computer | Product SWE; customer-facing evidence limited to the integrations team at ASAPP |
+| B | [Ariel Attias](https://linkedin.com/in/ariel-attias) | Forward Deployed Engineer @ Palantir Technologies | 41 | 3.4 | Dartmouth College (BA Comput | Location not stated on the profile, so the hard filter is unverified; confirm NYC before o |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
@@ -88,4 +92,9 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Clarion: NYC FDE/agent engineers at Sierra, Decagon, Cognition, Glean, Writer, Clay, Hex, Retool, Vercel; ex-Stripe/Datadog SEs; Columbia/Cornell Tech/NYU grads. Adds: Yousuf Kidwai (A, Sierra healthcare agent engineer NYC, ex-Tesla Sr SWE, NYU; profile fetched), Charity Quinn (lowered A to B: Cognition, ex-Retool #1 SE, ex-Capital One; ~1-yr hops), Derek Wu (B, Cognition deployed eng, ex-Vercel SA; non-CS degree), Brandon Kates (B, CoreWeave founding FDE, ex-C3 AI FDE, Cornell MEng; 15-mo gap). Cut: Matthew Tang (under 3 yrs, ML background), Sarah Herman (just joined Sierra, 6.4 yrs). Ignored embedded AI instructions in two profiles (Tom Deaney, Derek Wu); Deaney rejected as current Anthropic.
   - Re-checks: Ben Wolz, Justin Barlas, Richard Mu all still in role and pass. No removals.
   - Next: Varick pool is close to exhausted at the senior bar; try developer platforms adding agent products (Postman-style) for 5+ yr engineers, and testing-agent startups. Clarion: revisit Q1 2027 recent joiners (Tyler Hong, Ariel Skye Levy, Aliqyan T., Garret Andreine). Re-check Ellie Copps, Jessica F, Daniel Guillen again in a later run.
+- 2026-12-10 20:59 UTC, run 8:
+  - Varick: new angle per the role's full requirements (consultants and bankers who build agents): McKinsey/QuantumBlack, BCG X, Bain, Goldman/Evercore, plus ex-Snowflake/Datadog SAs. Adds: Brian L. (B, ex-Snowflake founding FDE building client agents, Columbia CS; now "stealth", ~3.4 yrs), Tina Xia (B, Sierra agent development 23 mo, ex-BCG, Duke; coding unproven). 117 rejected, mostly excluded, senior, NYC/Europe or non-coding.
+  - Clarion: NYC YC founding engineers, cloud CEs/SAs now at startups, Scale/Snowflake/Datadog NYC. Adds: Alexis Soto (A, Actively FDE, CMU CS, ex-Balyasny, ex-CTO; profile fetched), Chotoo Amin (lowered A to B: Rovi Health FDE, ex-Amazon 2.5 yrs, Brown; ~3.4 yrs, pre-seed), Jake Klaristenfeld (B, Tenex senior FDE, ex-Amazon, Michigan; 6 mo in role). Cut: Jack McGrath (last two roles under 12 mo, weaker school/company signal).
+  - Re-checks: Ellie Copps, Jessica F, Daniel Guillen pass again. No removals.
+  - Next: Varick: ex-Datadog/MongoDB/Databricks field engineers at Series A-B agent startups; Goldman/Evercore quants at Hebbia/Rogo/Brightwave SF. Clarion: re-check run 5-6 adds (Sukesh Ram, Kayla Moore, Hunter Fitzgerald, Joseph Engelhart).
 
