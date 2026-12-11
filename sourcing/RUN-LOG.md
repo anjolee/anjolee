@@ -119,3 +119,8 @@
 ## 2026-12-11 20:59 UTC: run 20 (re-check only)
   - No new sourcing (awaiting recruiter's call).
   - Re-checks of delivered Varick net-new-20: Gunguk Kim (Decagon Agent PM NYC), Shashank Venkat (Decagon Agent PM NYC), Aidan Donohue (Rogo Senior AI Engineer NYC) unchanged. Badi Parvaneh (AWS Senior SA, Strategic Accounts, SF) unchanged but LinkedIn now shows ~12.9 yrs total, just over the 12-yr cap; flag. No removals.
+
+## 2026-12-11 22:59 UTC: run 21 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick net-new-20: Josh Nkoy (Reducto founding SE, SF), Max Poff (StackAI FD AI Engineer NYC), Tahmid Hasan (Sierra Agent Engineer NYC) unchanged. Natnael Kassaw (Deployment Strategist, Brooklyn, ex-BCG) unchanged but LinkedIn shows ~14 yrs total (may count internships); confirm against the 12-yr cap. No removals.
+  - All 20 net-new-20 rows have now been re-checked.
