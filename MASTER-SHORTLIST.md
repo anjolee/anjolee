@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)
 
-Last rebuilt 2026-12-10 23:03 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-11 01:05 UTC. Nothing has been sent to anyone or written to Paraform.
 
-- Varick: 82 total, 8 new overnight
-- Clarion: 107 total, 26 new overnight
+- Varick: 83 total, 9 new overnight
+- Clarion: 113 total, 32 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -18,12 +18,14 @@ Last rebuilt 2026-12-10 23:03 UTC. Nothing has been sent to anyone or written to
 | B | [Denise Szeto](https://linkedin.com/in/deniseszeto) | Agent Engineer (Senior) @ Sierra | 10 | 9.5 | UC Berkeley (BA Computer Sci | Client-facing and agent work is only 10 months; before that a pure internal SWE |
 | B | [Brian L.](https://linkedin.com/in/brianlee1597) | Figuring it out - Stealth Mode (previous @ Stealth (ex-Snowflake) | 2 | 3.4 | Columbia University, BA Comp | Current stealth entry is only 2 months and may mean founder intent |
 | B | [Tina Xia](https://linkedin.com/in/tina-xia) | Agent Development @ Sierra | 23 | 4 | Duke University, BS Data Sci | Sierra 'Agent Development' covers both agent engineers and non-coding agent strategists, a |
+| B | [Dina Voevodsky](https://linkedin.com/in/dina-voevodsky) | None listed (last: Member of Technical S @ None listed (last: Arda  | 0 | 4.3 | Stanford (BS Math 2021, MS C | The LLM/agent build dealbreaker is NOT shown on her profile; it is only inferred from Pala |
 
 ## Clarion: new overnight
 
 | Tier | Name | Current | Mo | Yrs | School | Main risk |
 |---|---|---|---|---|---|---|
 | S | [Ben Wolz](https://linkedin.com/in/benwolz) | Forward Deployed Engineer @ Poetic (AI company-opera | 10 | 4.4 | MIT (BS Computer Science, 20 | 10 months into Poetic (recent move); no FT healthcare; profile has no detail on which Pala |
+| S | [Samuel Z. (Samuel Zhao)](https://linkedin.com/in/samuelczhao) | Member of Technical Staff @ Narrative (AI for risk/c | 11 | 5.0 | Carnegie Mellon University,  | Narrative just came out of stealth (Dec 2026), which may reduce willingness to move |
 | A | [Matthew Ho](https://linkedin.com/in/matthewsiuyinho) | Forward Deployed Engineer (founding FDE) @ Extend (NYC AI document- | 8 | 6.7 | Columbia University (MS Comp | Lowered from S on self-check: Merge years were support-leaning |
 | A | [Justin Barlas](https://linkedin.com/in/jbarlas1) | Forward Deployed Engineer @ Lightswitch (NYC propert | 11 | 3.9 | Brown University (Sc.B. Appl | Every date on the profile is a January, so dates may be rounded; Palantir account not name |
 | A | [Mohak Jain](https://linkedin.com/in/mohak-jain) | Forward Deployed Engineer (Agents Lead) @ Gecko Robotics | 22 | 4.5 | UC Berkeley, BS EECS + Bioen | Lowered from S on self-check: "Lead" title may push comp; confirm the listed co-founder ro |
@@ -32,6 +34,7 @@ Last rebuilt 2026-12-10 23:03 UTC. Nothing has been sent to anyone or written to
 | A | [Joseph Engelhart](https://linkedin.com/in/joseph-engelhart) | AI Engineering Lead (founding member, Fo @ Percheron Capital (PE fi | 12 | 5.2 | UT Austin, BS Computer Scien | Started in quant (Walleye 12 months, Manteio 12 months: not sub-year but short) |
 | A | [Yousuf Kidwai](https://linkedin.com/in/yousufkidwai) | Agent Engineer (Healthcare) @ Sierra | 11 | 3.9 | NYU, BS Computer Science (20 | NYU is borderline on the school list |
 | A | [Alexis Soto](https://linkedin.com/in/alexisbsoto) | Forward Deployed Engineer @ Actively (AI agents for  | 9 | 5.0 | Carnegie Mellon University,  | No healthcare |
+| A | [Kareem Koujah](https://linkedin.com/in/kareemkoujah) | Founding Engineer @ Avoca (AI front office f | 35 | 4.0 | UC Berkeley, BS Computer Sci | No explicit customer-facing or deployment description on the profile |
 | B | [Jake Gurevitch](https://linkedin.com/in/jake-gurevitch-6732a2208) | Enterprise Technical Lead / Forward Depl @ Palantir Technologies | 46 | 3.8 | University of Pennsylvania ( | Lowered from A on self-check: profile location PA and Enterprise Technical Lead title may  |
 | B | [Ellie Copps](https://linkedin.com/in/ellie-copps) | Forward Deployed Software Engineer @ Palantir Technologies | 15 | 3.4 | Middlebury College (BA Physi | Middlebury is not a target school and the degree is physics with a CS minor; external-cust |
 | B | [Jessica F](https://linkedin.com/in/jfang707) | Software Engineer @ Ramp | 17 | 6.7 | MIT (BS Computer Science) | Lowered from A on self-check: NYC not confirmed, ~7 |
@@ -49,6 +52,10 @@ Last rebuilt 2026-12-10 23:03 UTC. Nothing has been sent to anyone or written to
 | B | [Mark Ozdemir](https://linkedin.com/in/markozdemir) | Forward Deployed Engineer @ Norm (legal AI, $256M ra | 12 | 5.5 | Columbia University (BS Comp | Self-check: lowered A to B (8-mo ClaimsHero stint right before Norm; profile shows ~8 yrs  |
 | B | [Hemanth Yakkali](https://linkedin.com/in/hyakkali) | Senior Software Engineer @ Headway | 16 | 6.3 | Duke University (BS Computer | Product SWE; customer-facing evidence limited to the integrations team at ASAPP |
 | B | [Ariel Attias](https://linkedin.com/in/ariel-attias) | Forward Deployed Engineer @ Palantir Technologies | 41 | 3.4 | Dartmouth College (BA Comput | Location not stated on the profile, so the hard filter is unverified; confirm NYC before o |
+| B | [Helen Z. (Helen Zhang)](https://linkedin.com/in/helenezhang) | Member of Technical Staff @ Charta Health (AI chart  | 8 | 5.3 | Vanderbilt University, BS Co | No external customer-facing work shown |
+| B | [Alexander Guguchev](https://linkedin.com/in/alexanderguguchev) | Member of Technical Staff @ Norm (Norm Ai; AI-native | 18 | 4.7 | Georgia Tech, BS Computer Sc | Title is MTS, not FDE |
+| B | [Kirtan Patel (Kirtan P.)](https://linkedin.com/in/kirtanpatel98) | Forward Deployed Engineer @ Norm (Norm Ai) | 6 | 6.4 | Rutgers University, BS Compu | Pedigree is borderline: Rutgers is not on the list, and Tradeweb/Vanguard are not top engi |
+| B | [Devesh Sharma](https://linkedin.com/in/devesharma) | Senior Software Engineer @ Tempus AI | 9 | 7.1 | Duke University, BS Computer | 7 |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
@@ -97,4 +104,9 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Clarion: NYC YC founding engineers, cloud CEs/SAs now at startups, Scale/Snowflake/Datadog NYC. Adds: Alexis Soto (A, Actively FDE, CMU CS, ex-Balyasny, ex-CTO; profile fetched), Chotoo Amin (lowered A to B: Rovi Health FDE, ex-Amazon 2.5 yrs, Brown; ~3.4 yrs, pre-seed), Jake Klaristenfeld (B, Tenex senior FDE, ex-Amazon, Michigan; 6 mo in role). Cut: Jack McGrath (last two roles under 12 mo, weaker school/company signal).
   - Re-checks: Ellie Copps, Jessica F, Daniel Guillen pass again. No removals.
   - Next: Varick: ex-Datadog/MongoDB/Databricks field engineers at Series A-B agent startups; Goldman/Evercore quants at Hebbia/Rogo/Brightwave SF. Clarion: re-check run 5-6 adds (Sukesh Ram, Kayla Moore, Hunter Fitzgerald, Joseph Engelhart).
+- 2026-12-10 22:59 UTC, run 9:
+  - Varick: ex-Datadog/MongoDB/Databricks field engineers at Series A-B agent startups, and ex-Goldman/Evercore/MS strats at AI-for-finance startups in SF. 0 adds (34 rejected: mostly excluded, under 9 mo in role, outside SF, current OpenAI, no client-facing work). Both segments retired. The SF pool at the senior bar is close to exhausted.
+  - Clarion: Boston/Philly relocators (nothing), NYC health-tech scale-ups, NYC legal/insurance AI. Adds, all B after self-check: Patrick Barron (Headway SWE II, ex-Epic 3y8m, Michigan CS; lowered A to B, ~6.3 yrs and no FDE title), Mark Ozdemir (Norm FDE, ex-founding eng at Skye, Columbia; lowered A to B, recent 8-mo stint), Hemanth Yakkali (Headway senior SWE, Duke CS, ex-ASAPP integrations), Ariel Attias (Palantir FDE 3y5m, Dartmouth CS+BME; NYC not confirmed).
+  - Re-checks: Kayla Moore, Hunter Fitzgerald, Joseph Engelhart pass. No removals.
+  - Next: Varick: ex-Palantir FDEs 12-30 mo into Bay Area agent startups; QuantumBlack/BCG X engineers now building agents in SF. Clarion: Norm and Legora NYC integration teams, Candid Health and Stedi implementation engineers, Oscar engineers in customer-facing roles. Consider adding a third role (recruiter to choose).
 
