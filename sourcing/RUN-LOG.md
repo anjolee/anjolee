@@ -73,3 +73,11 @@
   - Re-checks: Tina Xia, Dina Voevodsky, Eugene Tian unchanged. No removals.
   - AI-directed text ignored: Mehul Arora (haiku request), Tony L.
   - Next: Varick: founder segment is the best yield; continue with 2024-25 acquired agent startups (acquirers: Snowflake, Databricks, Salesforce, ServiceNow, Workday).
+
+## 2026-12-11 06:59 UTC: run 13 (Varick only; Clarion and UA paused)
+  - Varick A: founders/early engineers of agent startups acquired by enterprise software cos; Agentforce/ServiceNow/Workday FDEs. Adds: Dan Yu (B, Stanford CS, founding engineer Bluebirds, ex-co-founder Accrual AI; About says closed to recruiting, current status unclear), Max Maio (B, co-founder Midship YC S24 SOX-audit agents, acquired 2026; UW-Madison; retention risk), Johnathan Van Gorp (B, founding FDE at Fin SF 12 mo, ex-Yahoo backend, Waterloo; work auth to confirm).
+  - Varick B: YC W23-S24 founders whose startups shut down; ex-Palantir/Scale/McKinsey/BCG X/Goldman at SF AI startups. Add: Alexandra Kissel (B, Sierra SWE 17 mo, ex-founder/CEO Rubber Ducky Labs YC W23, ex-SigOpt founding eng, CMU CS; ~12 yrs, current role not client-facing).
+  - Cut on self-check: Matthew Rastovac (Director of Product, Salesforce Agentforce; ex-founder Respell; too senior and likely over band; recruiter's call).
+  - Re-checks: Justin Tahara, Vanessa Salas, Denise Szeto unchanged. No removals.
+  - AI-directed text ignored: Dan Yu, Kyle Saunders, Tony L.
+  - Next: Fin SF FDE team (~12 mo in); technical co-founders of small YC agent startups bought by mid-size software cos; FDE relocators from NYC/Seattle/Boston with 9+ mo in role; YC F24/W25 founders whose startups shut down in early 2026.

@@ -1,8 +1,8 @@
 # Master shortlist: Varick Senior FDE (SF), Clarion FDE (NYC), United Accountants Founding FDE (NYC)
 
-Last rebuilt 2026-12-11 05:04 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-11 07:03 UTC. Nothing has been sent to anyone or written to Paraform.
 
-- Varick: 89 total, 15 new overnight
+- Varick: 93 total, 19 new overnight
 - Clarion: 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
@@ -26,6 +26,10 @@ Last rebuilt 2026-12-11 05:04 UTC. Nothing has been sent to anyone or written to
 | B | [Mehul Arora](https://linkedin.com/in/mehul-arora) | Building (engineer) @ Rox | 12 | 3.3 | Stanford (BS CS, MS MS&E) | About 3 |
 | B | [Aria Attar](https://linkedin.com/in/ariaattar) | Product, Cortex Code @ Snowflake | 13 | 6.5 | Texas State University (BS C | Product title at Snowflake, so confirm he still writes production code (brief v4 rules out |
 | B | [Josh L.](https://linkedin.com/in/joshlehga) | Forward Deployed Engineer, Applied AI @ Google | 9 | 11 | UC Berkeley (BA CS) | Total experience may exceed the 12-year cap: the profile shows 15 years with overlapping r |
+| B | [Dan Yu](https://linkedin.com/in/dxy96) | Founding Engineer @ Bluebirds (acquired by S | 32 | 8.0 | Stanford (BS CS) | His About says he is closed to unsolicited recruiting outreach and has text aimed at autom |
+| B | [Max Maio](https://linkedin.com/in/max-maio-897514195) | Co-Founder @ Midship (YC S24, AI agen | 30 | 6.3 | University of Wisconsin-Madi | School is not top-30, so his case rests on the YC founder signal |
+| B | [Johnathan Van Gorp](https://linkedin.com/in/johnathan-vg) | Forward Deployed Engineer (founding FDE) @ Fin (formerly Intercom;  | 12 | 7.4 | University of Waterloo (BASc | Only ~12 months of client-facing and LLM/agent work; nothing agentic before Fin |
+| B | [Alexandra Kissel](https://www.linkedin.com/in/alexandraj777) | Software Engineer @ Sierra | 17 | 12 | Carnegie Mellon University ( | About 12 years of FT experience, at the top of the 3-12 range |
 
 ## Clarion: new overnight
 
@@ -148,4 +152,12 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Reuse screen of ~130 Clarion rows: only Zuzanna and Sooraj pass. Tier 1 NYC FDEs (Tabs, Rillet, Rogo, Harvey, Hebbia, Legora) mostly joined 2025-26 and fail tenure.
   - Wilson Jusuf (rejected) has AI-directed text in profile; ignored.
   - Next: Sierra/Decagon NYC hires from 2024 or earlier; Palantir AIP FDEs with a 2+ yr prior role; early FDE/implementation hires at Numeric, Digits, BILL.
+
+## 2026-12-11 04:59 UTC: run 12 (Varick only, per recruiter: focus on Varick for now; Clarion and UA paused)
+  - Varick A: customer-facing titles in SF (Palantir Deployment Strategist, Sierra Agent Engineer/Strategist, Decagon Agent PM, Applied AI, SAs/SEs at Snowflake/Datadog/Databricks, Google Customer Engineer). Adds: Catherine M. (B, Sierra Agent Engineering Lead 18 mo, ex-Scale Staff SWE/EM, Caltech CS; comp may be above band), Elaine Tran (B, Sierra Agent Engineer ~19 mo, USC CS; SF and dates to confirm). Segment retired; revisit 2026 Sierra/Decagon joiners in Q1 2027.
+  - Varick B: ex-founders of acquired/shut-down agent startups, technical PMs, SEs at agent startups. Adds: Mehul Arora (B, Rox, ex-founder/CTO LightbulbML acquired 2024, Stanford CS; 3.3 yrs, client work thin), Aria Attar (B, Snowflake Cortex Code product, ex-co-founder/CEO TensorStax acquired by Snowflake; Texas State, founder signal; confirm coding), Josh L. (B, Google Applied AI FDE 9 mo, ex-Google Cloud AI Customer Engineer 4.5 yrs, Berkeley CS; may exceed 12 yrs).
+  - Cut on self-check: Sama Rao (presales, no build since 2021), Daniel Zamoshchin (Stanford CS, ex-co-founder/CTO Refactor; 2.4 yrs FT, below floor; recruiter's call). Also flagged: Sherie Pan (Penn CS, ex-Microsoft Copilot PM) if PM-only backgrounds are OK.
+  - Re-checks: Tina Xia, Dina Voevodsky, Eugene Tian unchanged. No removals.
+  - AI-directed text ignored: Mehul Arora (haiku request), Tony L.
+  - Next: Varick: founder segment is the best yield; continue with 2024-25 acquired agent startups (acquirers: Snowflake, Databricks, Salesforce, ServiceNow, Workday).
 
