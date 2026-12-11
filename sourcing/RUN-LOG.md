@@ -59,3 +59,9 @@
   - Correction: Rohan Sampath, Steven Wu and Kris Diallo were already on delivered Varick lists (v1/v2); master dedupe kept the original rows, so the net new Varick add this run is Eugene Tian only. They were already in exclude.txt; the sourcing agent missed its grep. From now on I check every add's handle against the existing master before writing a run file.
   - Fix: run processing now matches cuts and tier changes by LinkedIn handle, not name.
   - Next: Varick: founders of shut-down AI agent startups now at big-tech applied AI teams (Rohan-style). Clarion: re-check Samuel Z., Kareem Koujah, Patrick Barron.
+
+## 2026-12-11 03:28 UTC: United Accountants first pass
+  - UA: 4 adds, all B. Zuzanna Skoczylas (Harvard CS, Palantir NYC 3 yrs, Sierra Agent Engineer 23 mo; A in Jan 2027), Sooraj K. (UIUC, Bloomberg 2.8 yrs, Palantir FDE/Tech Lead 3.7 yrs; LLM work not dated), Jonathan Choi (Penn CS, Palantir FDE to AI Lead NYC; single employer), Aditya Tewari (Michigan, Palantir FDSE 3.3 yrs, YC co-founder 2.3 yrs). Choi and Tewari verified by fetch.
+  - Reuse screen of ~130 Clarion rows: only Zuzanna and Sooraj pass. Tier 1 NYC FDEs (Tabs, Rillet, Rogo, Harvey, Hebbia, Legora) mostly joined 2025-26 and fail tenure.
+  - Wilson Jusuf (rejected) has AI-directed text in profile; ignored.
+  - Next: Sierra/Decagon NYC hires from 2024 or earlier; Palantir AIP FDEs with a 2+ yr prior role; early FDE/implementation hires at Numeric, Digits, BILL.
