@@ -107,3 +107,7 @@
 ## 2026-12-11 14:59 UTC: run 17 (re-check only)
   - No new sourcing: the Varick SF pool at the current bar is exhausted (runs 13-16 yielded 1-4 each, mostly 1). Waiting on the recruiter's call on broadening or a new source.
   - Re-checks of delivered Varick net-new-20 A-tiers: Tom Kimbrell (Stuut FDE NYC, relocator), Andy Spezzatti (Zapier Senior Applied AI SF, EB1A green card), Jeremy Berkowitz (Distyl AI Strategist NYC, relocator), Suren Gunturu (AWS GenAI Innovation Center, Data Scientist II title) all unchanged. No removals. Note: Suren's title is Data Scientist, which the HM says is not landing; recruiter may want to deprioritize.
+
+## 2026-12-11 16:59 UTC: run 18 (re-check only)
+  - No new sourcing (Varick pool exhausted at current bar; awaiting recruiter's call).
+  - Re-checks of delivered Varick net-new-20 A-tiers: Abhilash B. (AWS Deep Learning Architect, customer GenAI work, Santa Clara), Benjamin Danek (Palantir FD AI Engineer NYC since Nov 2025; About still has AI-directed text, ignored), Mateusz Cikowski (Scale FDE NYC since Dec 2025) unchanged. Raj Khare: still at Rogo (9 mo) but headline now reads "Founder at Offset"; may be starting a company, flag before outreach. No removals.
