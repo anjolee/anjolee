@@ -96,3 +96,10 @@
   - Both segments exhausted. Revisit Scale 2025 FDE joiners and Databricks AI FDEs in mid-2027.
   - Re-checks: Andrew Jeffers (FurtherAI FDE, SF), Elaine Tran (Sierra SF confirmed, Jan 2025 start) pass. No removals.
   - Next: recruiter decision needed on broadening (12-yr cap for ex-founders, PM-only profiles, non-top-30 with strong FDE work such as Evan Chen) or a Juicebox source.
+
+## 2026-12-11 12:59 UTC: run 16 (Varick only, single agent; Clarion and UA paused)
+  - Varick: SF deployed/field engineers at Cognition, Decagon, Cursor, Harvey, ElevenLabs, Retell, Bland, Vapi, Hebbia, Rillet, Basis, Writer, Mistral, Cohere, Perplexity, Replit. Add: Joseph Yang (B, Cursor Field Engineer SF 10 mo, enterprise coding-agent deployments; two-time AI founder (PearX W24); ex-Amazon SWE 3.4 yrs; UIUC EE; last three roles 9-12 mo each, confirm founder work).
+  - Paul Davis re-reviewed: still rejected (8 mo in role after a 5-mo gap, no top-30 school, Foundry data work without LLM shipping, work auth unclear).
+  - Most 2026 hires at these companies reach 12 months in Q1-Q2 2027; revisit then.
+  - AI-directed text ignored: Kody Low.
+  - No re-checks this run.
