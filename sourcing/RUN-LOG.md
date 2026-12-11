@@ -89,3 +89,10 @@
   - Re-checks: Alexander Baker (now Cognition, title changed to Delta Engineer; pass), Brian L. (left Snowflake Oct 2026, now in stealth 2 mo; still B, note low tenure). No removals.
   - AI-directed text ignored: Griffin Holt, Patrick M., Kyle Saunders.
   - Next: Exa SF pool is very thin at the bar. Options for the recruiter: relax the 12-yr cap for strong ex-founders, accept PM-only profiles (Sherie Pan, Curtis Lee, Thomas Pan), or try a Juicebox search on the Varick project.
+
+## 2026-12-11 10:59 UTC: run 15 (Varick only; Clarion and UA paused)
+  - Varick A: AI engineers at PwC/EY/KPMG/Bain/McKinsey/IBM/Slalom in SF and their 2024-25 leavers. Add: Ajay Kallepalli (B, PwC AI Engineer SF 16 mo, agentic AI/RAG, ex-Arango GraphRAG, UCLA; client work and work auth to confirm; two short stints during MS). Near miss: Evan Chen (IBM FDE, strong agent and client work, CSULB, no top-30 school).
+  - Varick B: current Palantir/Scale/Databricks/Snowflake FDEs in the Bay Area. Add: Dinc Basar (B, Snowflake AI FDE Tech Lead 14 mo, ex-C3 AI FDE/Senior FDE 5 yrs, CMU math+CS; hands-on agent work to confirm). Note: this agent rejected Paul Davis for a PwC background, but PwC is allowed for Varick; revisit.
+  - Both segments exhausted. Revisit Scale 2025 FDE joiners and Databricks AI FDEs in mid-2027.
+  - Re-checks: Andrew Jeffers (FurtherAI FDE, SF), Elaine Tran (Sierra SF confirmed, Jan 2025 start) pass. No removals.
+  - Next: recruiter decision needed on broadening (12-yr cap for ex-founders, PM-only profiles, non-top-30 with strong FDE work such as Evan Chen) or a Juicebox source.
