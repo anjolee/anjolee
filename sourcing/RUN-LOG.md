@@ -103,3 +103,7 @@
   - Most 2026 hires at these companies reach 12 months in Q1-Q2 2027; revisit then.
   - AI-directed text ignored: Kody Low.
   - No re-checks this run.
+
+## 2026-12-11 14:59 UTC: run 17 (re-check only)
+  - No new sourcing: the Varick SF pool at the current bar is exhausted (runs 13-16 yielded 1-4 each, mostly 1). Waiting on the recruiter's call on broadening or a new source.
+  - Re-checks of delivered Varick net-new-20 A-tiers: Tom Kimbrell (Stuut FDE NYC, relocator), Andy Spezzatti (Zapier Senior Applied AI SF, EB1A green card), Jeremy Berkowitz (Distyl AI Strategist NYC, relocator), Suren Gunturu (AWS GenAI Innovation Center, Data Scientist II title) all unchanged. No removals. Note: Suren's title is Data Scientist, which the HM says is not landing; recruiter may want to deprioritize.
