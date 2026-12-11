@@ -30,7 +30,7 @@ def load():
     out, seen = [], set()
     for f, overnight in files:
         base = os.path.basename(f)
-        role = 'Varick' if base.startswith('varick') else 'Clarion' if base.startswith('clarion') else None
+        role = 'Varick' if base.startswith('varick') else 'Clarion' if base.startswith('clarion') else 'United Accountants' if base.startswith('ua') else None
         if not role:
             continue
         for r in csv.DictReader(open(f)):
@@ -63,7 +63,8 @@ def main():
     new_fill = PatternFill('solid', fgColor='FFF2CC')
     for sheet, filt in [('Overnight NEW', lambda r: r['new_overnight']),
                         ('Varick (all)', lambda r: r['role'] == 'Varick'),
-                        ('Clarion (all)', lambda r: r['role'] == 'Clarion')]:
+                        ('Clarion (all)', lambda r: r['role'] == 'Clarion'),
+                        ('United Accountants (all)', lambda r: r['role'] == 'United Accountants')]:
         ws = wb.create_sheet(sheet)
         ws.append(COLS)
         for c in ws[1]:
@@ -91,12 +92,13 @@ def main():
 
     now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')
     count = lambda role, new=None: sum(1 for r in rows if r['role'] == role and (new is None or bool(r['new_overnight']) == new))
-    md = [f'# Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)', '',
+    md = [f'# Master shortlist: Varick Senior FDE (SF), Clarion FDE (NYC), United Accountants Founding FDE (NYC)', '',
           f'Last rebuilt {now}. Nothing has been sent to anyone or written to Paraform.', '',
           f'- Varick: {count("Varick")} total, {count("Varick", True)} new overnight',
           f'- Clarion: {count("Clarion")} total, {count("Clarion", True)} new overnight',
+          f'- United Accountants: {count("United Accountants")} total, {count("United Accountants", True)} new overnight',
           f'- Removed on re-check: {len(removed)}', '']
-    for role in ('Varick', 'Clarion'):
+    for role in ('Varick', 'Clarion', 'United Accountants'):
         md += [f'## {role}: new overnight', '', '| Tier | Name | Current | Mo | Yrs | School | Main risk |', '|---|---|---|---|---|---|---|']
         for r in rows:
             if r['role'] == role and r['new_overnight']:
@@ -107,7 +109,7 @@ def main():
     if os.path.exists(lp):
         md += ['## Run log', '', open(lp).read()]
     open(os.path.join(ROOT, 'MASTER-SHORTLIST.md'), 'w').write('\n'.join(md) + '\n')
-    print('rows', len(rows), 'varick', count('Varick'), 'clarion', count('Clarion'), 'new', sum(1 for r in rows if r['new_overnight']))
+    print('rows', len(rows), 'varick', count('Varick'), 'clarion', count('Clarion'), 'ua', count('United Accountants'), 'new', sum(1 for r in rows if r['new_overnight']))
 
 
 if __name__ == '__main__':

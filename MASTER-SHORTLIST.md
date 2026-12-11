@@ -1,9 +1,10 @@
-# Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)
+# Master shortlist: Varick Senior FDE (SF), Clarion FDE (NYC), United Accountants Founding FDE (NYC)
 
-Last rebuilt 2026-12-11 03:03 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-11 03:23 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 84 total, 10 new overnight
 - Clarion: 117 total, 36 new overnight
+- United Accountants: 0 total, 0 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -62,6 +63,11 @@ Last rebuilt 2026-12-11 03:03 UTC. Nothing has been sent to anyone or written to
 | B | [Yuki Peters](https://linkedin.com/in/yuki-peters) | Software Engineer @ Verse Medical | 27 | 5.0 | Duke University, BS Computer | Qualtrics years were in Seattle |
 | B | [Ally Dalman](https://linkedin.com/in/ally-dalman) | Software Engineer @ Forus | 15 | 5.6 | Princeton University, BSE Co | No customer-facing or deployment work is verified |
 
+## United Accountants: new overnight
+
+| Tier | Name | Current | Mo | Yrs | School | Main risk |
+|---|---|---|---|---|---|---|
+
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
 ## Run log
@@ -119,4 +125,12 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Clarion: NYC integration teams (Norm, Legora, Candid, Stedi, Oscar, Abridge, Charta), NYC AI-native startups with customer work, Palantir FDE alumni. Adds: Samuel Z. (lowered S to A: CMU, Palantir FDE 3y, Anduril FDE 1y, Narrative MTS; profile fetched), Kareem Koujah (A, Avoca founding eng 35 mo, ex-Amazon NYC, Berkeley; profile fetched, direct customer work to confirm), Helen Z. (B, Charta Health, ex-Plaid/Robinhood, Vanderbilt), Alexander Guguchev (B, Norm MTS, ex-Amazon NYC, Georgia Tech), Kirtan Patel (B, Norm FDE, TS/NestJS, Rutgers; 6 mo in role), Devesh Sharma (B, Tempus EHR integrations 7 yrs, Duke; top of band, one employer).
   - Re-checks: Yousuf Kidwai, Alexis Soto, Alexander Baker pass. No removals.
   - Next: Varick needs a different source or criteria change (Exa SF pool exhausted); options are NYC ex-Palantir AI leads open to SF, or a Juicebox search on the Varick project. Clarion yield holding at 4-6 per run.
+- 2026-12-11 02:59 UTC, run 11:
+  - Varick: relocators with SF ties, ex-Scale FDEs 9+ mo in new roles, Bay Area ex-founders now FDEs. Adds: Rohan Sampath (A, Google Applied AI "AI agents for the enterprise" 23 mo, ex-cofounder/CEO Copilot AI sales agent $3M seed, ex-McKinsey, Stanford; profile fetched), Steven Wu (A, Retell tech lead FDE since Jan 2025, ex-C3 AI SE 2y, CMU CS; profile fetched), Kris Diallo (B, Cresta FDE 13 mo, ex-Salesforce MLE, Brown CS), Eugene Tian (B, NYC, would relocate; ex-Scale senior FDE, Stanford BS/MS CS).
+  - Recruiter decision: Varick's Paraform listing accepts PM/consultant backgrounds, so two people cut by the older brief may qualify: Curtis Lee (linkedin.com/in/curtislee645; Berkeley, 3x AI founder, now Sierra strategist) and Thomas Pan (linkedin.com/in/thomaslpan; Stanford, ex-QuantumBlack, Decagon Agent PM in NYC). Not added; flagged for review.
+  - Clarion: NYC voice/front-office AI, healthcare SaaS implementation teams, quant-to-FDE. Adds: Sarah Han (lowered A to B: ElevenLabs FDE NYC 15 mo, ex-Capital One MLE, Rice CS; ML background, headline now Research Engineering), Tommy Johnson (B, Silna SWE, ex-Amazon NYC, Yale CS; customer work unconfirmed), Yuki Peters (B, Verse Medical, ex-Qualtrics integrations, Duke CS), Ally Dalman (B, Forus, ex-Google 4 yrs, Princeton CS; 9-mo gap, customer work unconfirmed). Cut: Rayyan Khan (exactly 6 mo in role after a 5-mo gap; Yahoo background).
+  - Re-checks: Charity Quinn, Derek Wu, Brandon Kates, Andrew Jeffers pass. No removals. (Derek Wu's profile still carries an AI-directed instruction; ignored.)
+  - Correction: Rohan Sampath, Steven Wu and Kris Diallo were already on delivered Varick lists (v1/v2); master dedupe kept the original rows, so the net new Varick add this run is Eugene Tian only. They were already in exclude.txt; the sourcing agent missed its grep. From now on I check every add's handle against the existing master before writing a run file.
+  - Fix: run processing now matches cuts and tier changes by LinkedIn handle, not name.
+  - Next: Varick: founders of shut-down AI agent startups now at big-tech applied AI teams (Rohan-style). Clarion: re-check Samuel Z., Kareem Koujah, Patrick Barron.
 
