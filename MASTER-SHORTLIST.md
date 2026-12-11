@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF) and Clarion FDE (NYC)
 
-Last rebuilt 2026-12-11 01:05 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-11 03:03 UTC. Nothing has been sent to anyone or written to Paraform.
 
-- Varick: 83 total, 9 new overnight
-- Clarion: 113 total, 32 new overnight
+- Varick: 84 total, 10 new overnight
+- Clarion: 117 total, 36 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -19,6 +19,7 @@ Last rebuilt 2026-12-11 01:05 UTC. Nothing has been sent to anyone or written to
 | B | [Brian L.](https://linkedin.com/in/brianlee1597) | Figuring it out - Stealth Mode (previous @ Stealth (ex-Snowflake) | 2 | 3.4 | Columbia University, BA Comp | Current stealth entry is only 2 months and may mean founder intent |
 | B | [Tina Xia](https://linkedin.com/in/tina-xia) | Agent Development @ Sierra | 23 | 4 | Duke University, BS Data Sci | Sierra 'Agent Development' covers both agent engineers and non-coding agent strategists, a |
 | B | [Dina Voevodsky](https://linkedin.com/in/dina-voevodsky) | None listed (last: Member of Technical S @ None listed (last: Arda  | 0 | 4.3 | Stanford (BS Math 2021, MS C | The LLM/agent build dealbreaker is NOT shown on her profile; it is only inferred from Pala |
+| B | [Eugene Tian](https://linkedin.com/in/eugene-tian) | Senior Product Engineer @ FLORA | 11 | 5.5 | Stanford (BS Computer Scienc | Only 6 months in a client-facing FDE role; the current job is product engineering with no  |
 
 ## Clarion: new overnight
 
@@ -56,6 +57,10 @@ Last rebuilt 2026-12-11 01:05 UTC. Nothing has been sent to anyone or written to
 | B | [Alexander Guguchev](https://linkedin.com/in/alexanderguguchev) | Member of Technical Staff @ Norm (Norm Ai; AI-native | 18 | 4.7 | Georgia Tech, BS Computer Sc | Title is MTS, not FDE |
 | B | [Kirtan Patel (Kirtan P.)](https://linkedin.com/in/kirtanpatel98) | Forward Deployed Engineer @ Norm (Norm Ai) | 6 | 6.4 | Rutgers University, BS Compu | Pedigree is borderline: Rutgers is not on the list, and Tradeweb/Vanguard are not top engi |
 | B | [Devesh Sharma](https://linkedin.com/in/devesharma) | Senior Software Engineer @ Tempus AI | 9 | 7.1 | Duke University, BS Computer | 7 |
+| B | [Sarah Han](https://linkedin.com/in/sarah-han) | Forward Deployed Engineer @ ElevenLabs | 15 | 3.3 | Rice University, BS Computer | Self-check: lowered A to B (~3 |
+| B | [Tommy Johnson](https://linkedin.com/in/tommy-johnson-7449931b4) | Software Engineer @ Silna | 29 | 5.3 | Yale University, BS Computer | Profile shows product SWE work only |
+| B | [Yuki Peters](https://linkedin.com/in/yuki-peters) | Software Engineer @ Verse Medical | 27 | 5.0 | Duke University, BS Computer | Qualtrics years were in Seattle |
+| B | [Ally Dalman](https://linkedin.com/in/ally-dalman) | Software Engineer @ Forus | 15 | 5.6 | Princeton University, BSE Co | No customer-facing or deployment work is verified |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
