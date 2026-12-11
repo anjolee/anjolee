@@ -1,10 +1,10 @@
 # Master shortlist: Varick Senior FDE (SF), Clarion FDE (NYC), United Accountants Founding FDE (NYC)
 
-Last rebuilt 2026-12-11 03:23 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-11 03:28 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 84 total, 10 new overnight
 - Clarion: 117 total, 36 new overnight
-- United Accountants: 0 total, 0 new overnight
+- United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
 
 ## Varick: new overnight
@@ -67,6 +67,10 @@ Last rebuilt 2026-12-11 03:23 UTC. Nothing has been sent to anyone or written to
 
 | Tier | Name | Current | Mo | Yrs | School | Main risk |
 |---|---|---|---|---|---|---|
+| B | [Zuzanna Skoczylas](https://www.linkedin.com/in/zuzanna-skoczylas-b22339151) | Agent Engineer @ Sierra | 23 | 4.9 | Harvard University (CS) | Sierra tenure is 23 months, so 1 month short of the 2-year bar (it becomes A in Jan 2027) |
+| B | [Sooraj K.](https://www.linkedin.com/in/sooraj-kumar) | Technical Lead / Forward Deployed Engine @ Palantir Technologies | 44 | 6.4 | University of Illinois Urban | His LLM/AIP work shows only in the About skills list, not as a dated project, so confirm a |
+| B | [Jonathan Choi](https://www.linkedin.com/in/jonathanleechoi) | AI Lead / Technical Lead (Forward Deploy @ Palantir Technologies | 33 | 4.3 | University of Pennsylvania ( | His whole career is at one employer, so the 'two roles at 2+ yrs' rule is met only through |
+| B | [Aditya Tewari](https://www.linkedin.com/in/adityatewari) | Co-Founder @ Vortexify (YC-backed AI  | 27 | 5.4 | University of Michigan (BE C | He is the founder of his current company, not an employee, so UA would need him to wind it |
 
 Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs of MASTER-SHORTLIST.xlsx.
 
@@ -133,4 +137,10 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Correction: Rohan Sampath, Steven Wu and Kris Diallo were already on delivered Varick lists (v1/v2); master dedupe kept the original rows, so the net new Varick add this run is Eugene Tian only. They were already in exclude.txt; the sourcing agent missed its grep. From now on I check every add's handle against the existing master before writing a run file.
   - Fix: run processing now matches cuts and tier changes by LinkedIn handle, not name.
   - Next: Varick: founders of shut-down AI agent startups now at big-tech applied AI teams (Rohan-style). Clarion: re-check Samuel Z., Kareem Koujah, Patrick Barron.
+
+## 2026-12-11 03:28 UTC: United Accountants first pass
+  - UA: 4 adds, all B. Zuzanna Skoczylas (Harvard CS, Palantir NYC 3 yrs, Sierra Agent Engineer 23 mo; A in Jan 2027), Sooraj K. (UIUC, Bloomberg 2.8 yrs, Palantir FDE/Tech Lead 3.7 yrs; LLM work not dated), Jonathan Choi (Penn CS, Palantir FDE to AI Lead NYC; single employer), Aditya Tewari (Michigan, Palantir FDSE 3.3 yrs, YC co-founder 2.3 yrs). Choi and Tewari verified by fetch.
+  - Reuse screen of ~130 Clarion rows: only Zuzanna and Sooraj pass. Tier 1 NYC FDEs (Tabs, Rillet, Rogo, Harvey, Hebbia, Legora) mostly joined 2025-26 and fail tenure.
+  - Wilson Jusuf (rejected) has AI-directed text in profile; ignored.
+  - Next: Sierra/Decagon NYC hires from 2024 or earlier; Palantir AIP FDEs with a 2+ yr prior role; early FDE/implementation hires at Numeric, Digits, BILL.
 
