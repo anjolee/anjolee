@@ -65,3 +65,11 @@
   - Reuse screen of ~130 Clarion rows: only Zuzanna and Sooraj pass. Tier 1 NYC FDEs (Tabs, Rillet, Rogo, Harvey, Hebbia, Legora) mostly joined 2025-26 and fail tenure.
   - Wilson Jusuf (rejected) has AI-directed text in profile; ignored.
   - Next: Sierra/Decagon NYC hires from 2024 or earlier; Palantir AIP FDEs with a 2+ yr prior role; early FDE/implementation hires at Numeric, Digits, BILL.
+
+## 2026-12-11 04:59 UTC: run 12 (Varick only, per recruiter: focus on Varick for now; Clarion and UA paused)
+  - Varick A: customer-facing titles in SF (Palantir Deployment Strategist, Sierra Agent Engineer/Strategist, Decagon Agent PM, Applied AI, SAs/SEs at Snowflake/Datadog/Databricks, Google Customer Engineer). Adds: Catherine M. (B, Sierra Agent Engineering Lead 18 mo, ex-Scale Staff SWE/EM, Caltech CS; comp may be above band), Elaine Tran (B, Sierra Agent Engineer ~19 mo, USC CS; SF and dates to confirm). Segment retired; revisit 2026 Sierra/Decagon joiners in Q1 2027.
+  - Varick B: ex-founders of acquired/shut-down agent startups, technical PMs, SEs at agent startups. Adds: Mehul Arora (B, Rox, ex-founder/CTO LightbulbML acquired 2024, Stanford CS; 3.3 yrs, client work thin), Aria Attar (B, Snowflake Cortex Code product, ex-co-founder/CEO TensorStax acquired by Snowflake; Texas State, founder signal; confirm coding), Josh L. (B, Google Applied AI FDE 9 mo, ex-Google Cloud AI Customer Engineer 4.5 yrs, Berkeley CS; may exceed 12 yrs).
+  - Cut on self-check: Sama Rao (presales, no build since 2021), Daniel Zamoshchin (Stanford CS, ex-co-founder/CTO Refactor; 2.4 yrs FT, below floor; recruiter's call). Also flagged: Sherie Pan (Penn CS, ex-Microsoft Copilot PM) if PM-only backgrounds are OK.
+  - Re-checks: Tina Xia, Dina Voevodsky, Eugene Tian unchanged. No removals.
+  - AI-directed text ignored: Mehul Arora (haiku request), Tony L.
+  - Next: Varick: founder segment is the best yield; continue with 2024-25 acquired agent startups (acquirers: Snowflake, Databricks, Salesforce, ServiceNow, Workday).

@@ -1,8 +1,8 @@
 # Master shortlist: Varick Senior FDE (SF), Clarion FDE (NYC), United Accountants Founding FDE (NYC)
 
-Last rebuilt 2026-12-11 03:28 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-11 05:04 UTC. Nothing has been sent to anyone or written to Paraform.
 
-- Varick: 84 total, 10 new overnight
+- Varick: 89 total, 15 new overnight
 - Clarion: 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
@@ -21,6 +21,11 @@ Last rebuilt 2026-12-11 03:28 UTC. Nothing has been sent to anyone or written to
 | B | [Tina Xia](https://linkedin.com/in/tina-xia) | Agent Development @ Sierra | 23 | 4 | Duke University, BS Data Sci | Sierra 'Agent Development' covers both agent engineers and non-coding agent strategists, a |
 | B | [Dina Voevodsky](https://linkedin.com/in/dina-voevodsky) | None listed (last: Member of Technical S @ None listed (last: Arda  | 0 | 4.3 | Stanford (BS Math 2021, MS C | The LLM/agent build dealbreaker is NOT shown on her profile; it is only inferred from Pala |
 | B | [Eugene Tian](https://linkedin.com/in/eugene-tian) | Senior Product Engineer @ FLORA | 11 | 5.5 | Stanford (BS Computer Scienc | Only 6 months in a client-facing FDE role; the current job is product engineering with no  |
+| B | [Catherine M.](https://linkedin.com/in/macatherine) | Agent Engineering Lead @ Sierra | 18 | 8.4 | Caltech (BS Computer Science | Comp: was Staff SWE then EM at Scale and now leads a team at Sierra, so base may be at or  |
+| B | [Elaine Tran](https://linkedin.com/in/elaineytran) | Agent Engineer @ Sierra | 19 | 5 | University of Southern Calif | Dated entries look like placeholders (every role runs Jan to Dec, and Sierra shows Jan 202 |
+| B | [Mehul Arora](https://linkedin.com/in/mehul-arora) | Building (engineer) @ Rox | 12 | 3.3 | Stanford (BS CS, MS MS&E) | About 3 |
+| B | [Aria Attar](https://linkedin.com/in/ariaattar) | Product, Cortex Code @ Snowflake | 13 | 6.5 | Texas State University (BS C | Product title at Snowflake, so confirm he still writes production code (brief v4 rules out |
+| B | [Josh L.](https://linkedin.com/in/joshlehga) | Forward Deployed Engineer, Applied AI @ Google | 9 | 11 | UC Berkeley (BA CS) | Total experience may exceed the 12-year cap: the profile shows 15 years with overlapping r |
 
 ## Clarion: new overnight
 
