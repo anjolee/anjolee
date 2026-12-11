@@ -1,8 +1,8 @@
 # Master shortlist: Varick Senior FDE (SF), Clarion FDE (NYC), United Accountants Founding FDE (NYC)
 
-Last rebuilt 2026-12-11 07:03 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-11 09:03 UTC. Nothing has been sent to anyone or written to Paraform.
 
-- Varick: 93 total, 19 new overnight
+- Varick: 96 total, 22 new overnight
 - Clarion: 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
@@ -30,6 +30,9 @@ Last rebuilt 2026-12-11 07:03 UTC. Nothing has been sent to anyone or written to
 | B | [Max Maio](https://linkedin.com/in/max-maio-897514195) | Co-Founder @ Midship (YC S24, AI agen | 30 | 6.3 | University of Wisconsin-Madi | School is not top-30, so his case rests on the YC founder signal |
 | B | [Johnathan Van Gorp](https://linkedin.com/in/johnathan-vg) | Forward Deployed Engineer (founding FDE) @ Fin (formerly Intercom;  | 12 | 7.4 | University of Waterloo (BASc | Only ~12 months of client-facing and LLM/agent work; nothing agentic before Fin |
 | B | [Alexandra Kissel](https://www.linkedin.com/in/alexandraj777) | Software Engineer @ Sierra | 17 | 12 | Carnegie Mellon University ( | About 12 years of FT experience, at the top of the 3-12 range |
+| B | [Andrew Chang](https://linkedin.com/in/achang97) | Software Engineer, Agent Platform / Agen @ Figma | 23 | 7.5 | Stanford University, BS Comp | The current Figma role is listed in New York even though his profile says SF Bay, so confi |
+| B | [Alex Desbans](https://www.linkedin.com/in/alexdesbans) | Forward Deployed Engineer @ HappyRobot | 13 | 3.4 | Duke University (BS ECE + CS | Weak SF tie: employer is SF-HQ'd and he grew up in Orange County, CA, but he has never liv |
+| B | [Michael Copley](https://www.linkedin.com/in/mcopley08) | Lead Forward Deployed Engineer @ Woodbridge Technology Pa | 16 | 10.5 | University of Michigan (BS C | No SF tie found (worked in LA, Seattle and Chicago only), so relocation is unproven |
 
 ## Clarion: new overnight
 
@@ -160,4 +163,12 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Re-checks: Tina Xia, Dina Voevodsky, Eugene Tian unchanged. No removals.
   - AI-directed text ignored: Mehul Arora (haiku request), Tony L.
   - Next: Varick: founder segment is the best yield; continue with 2024-25 acquired agent startups (acquirers: Snowflake, Databricks, Salesforce, ServiceNow, Workday).
+
+## 2026-12-11 06:59 UTC: run 13 (Varick only; Clarion and UA paused)
+  - Varick A: founders/early engineers of agent startups acquired by enterprise software cos; Agentforce/ServiceNow/Workday FDEs. Adds: Dan Yu (B, Stanford CS, founding engineer Bluebirds, ex-co-founder Accrual AI; About says closed to recruiting, current status unclear), Max Maio (B, co-founder Midship YC S24 SOX-audit agents, acquired 2026; UW-Madison; retention risk), Johnathan Van Gorp (B, founding FDE at Fin SF 12 mo, ex-Yahoo backend, Waterloo; work auth to confirm).
+  - Varick B: YC W23-S24 founders whose startups shut down; ex-Palantir/Scale/McKinsey/BCG X/Goldman at SF AI startups. Add: Alexandra Kissel (B, Sierra SWE 17 mo, ex-founder/CEO Rubber Ducky Labs YC W23, ex-SigOpt founding eng, CMU CS; ~12 yrs, current role not client-facing).
+  - Cut on self-check: Matthew Rastovac (Director of Product, Salesforce Agentforce; ex-founder Respell; too senior and likely over band; recruiter's call).
+  - Re-checks: Justin Tahara, Vanessa Salas, Denise Szeto unchanged. No removals.
+  - AI-directed text ignored: Dan Yu, Kyle Saunders, Tony L.
+  - Next: Fin SF FDE team (~12 mo in); technical co-founders of small YC agent startups bought by mid-size software cos; FDE relocators from NYC/Seattle/Boston with 9+ mo in role; YC F24/W25 founders whose startups shut down in early 2026.
 

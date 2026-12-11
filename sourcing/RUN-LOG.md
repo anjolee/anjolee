@@ -81,3 +81,11 @@
   - Re-checks: Justin Tahara, Vanessa Salas, Denise Szeto unchanged. No removals.
   - AI-directed text ignored: Dan Yu, Kyle Saunders, Tony L.
   - Next: Fin SF FDE team (~12 mo in); technical co-founders of small YC agent startups bought by mid-size software cos; FDE relocators from NYC/Seattle/Boston with 9+ mo in role; YC F24/W25 founders whose startups shut down in early 2026.
+
+## 2026-12-11 08:59 UTC: run 14 (Varick only; Clarion and UA paused)
+  - Varick A: Fin SF FDE team; YC agent founders acquired by mid-size software cos. Add: Andrew Chang (B, Figma agent platform SWE 23 mo, ex-co-founder Omni YC S20 acquired by Coinbase and Elixir voice-agent monitoring, Stanford CS; client work only as founder; NYC vs SF to confirm). Both segments exhausted.
+  - Varick B: relocators (Seattle/Boston/Chicago/LA/Denver) and YC F24/W25 shutdowns. Adds: Alex Desbans (B, HappyRobot FDE 13 mo, ex-Amazon, Duke; Chicago/NYC, 3.4 yrs, relocation unconfirmed), Michael Copley (B, Lead FDE Woodbridge Technology Partners Chicago, ex-co-founder/CTO Barsala exit, Michigan CS; no SF tie, comp may be high). Both segments thin; paused.
+  - Flag for recruiter: Akshit Khurana (ex-CTO Narrative YC W23, Ramp 18 mo; 13.4 yrs, over cap).
+  - Re-checks: Alexander Baker (now Cognition, title changed to Delta Engineer; pass), Brian L. (left Snowflake Oct 2026, now in stealth 2 mo; still B, note low tenure). No removals.
+  - AI-directed text ignored: Griffin Holt, Patrick M., Kyle Saunders.
+  - Next: Exa SF pool is very thin at the bar. Options for the recruiter: relax the 12-yr cap for strong ex-founders, accept PM-only profiles (Sherie Pan, Curtis Lee, Thomas Pan), or try a Juicebox search on the Varick project.
