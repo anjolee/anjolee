@@ -111,3 +111,7 @@
 ## 2026-12-11 16:59 UTC: run 18 (re-check only)
   - No new sourcing (Varick pool exhausted at current bar; awaiting recruiter's call).
   - Re-checks of delivered Varick net-new-20 A-tiers: Abhilash B. (AWS Deep Learning Architect, customer GenAI work, Santa Clara), Benjamin Danek (Palantir FD AI Engineer NYC since Nov 2025; About still has AI-directed text, ignored), Mateusz Cikowski (Scale FDE NYC since Dec 2025) unchanged. Raj Khare: still at Rogo (9 mo) but headline now reads "Founder at Offset"; may be starting a company, flag before outreach. No removals.
+
+## 2026-12-11 18:59 UTC: run 19 (re-check only)
+  - No new sourcing (awaiting recruiter's call on broadening or a new source).
+  - Re-checks of delivered Varick net-new-20: Joshua R. (Palantir FDE NYC since Jul 2022), Alan Wu (Sierra Agent Engineer NYC since Dec 2025), Patrick Hompe (Percheron founding AI deployment lead NYC, ex-Palantir), Kara Yang (AWS GenAI/agentic, Bay Area) unchanged. No removals.
