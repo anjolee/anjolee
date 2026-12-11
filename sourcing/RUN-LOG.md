@@ -115,3 +115,7 @@
 ## 2026-12-11 18:59 UTC: run 19 (re-check only)
   - No new sourcing (awaiting recruiter's call on broadening or a new source).
   - Re-checks of delivered Varick net-new-20: Joshua R. (Palantir FDE NYC since Jul 2022), Alan Wu (Sierra Agent Engineer NYC since Dec 2025), Patrick Hompe (Percheron founding AI deployment lead NYC, ex-Palantir), Kara Yang (AWS GenAI/agentic, Bay Area) unchanged. No removals.
+
+## 2026-12-11 20:59 UTC: run 20 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick net-new-20: Gunguk Kim (Decagon Agent PM NYC), Shashank Venkat (Decagon Agent PM NYC), Aidan Donohue (Rogo Senior AI Engineer NYC) unchanged. Badi Parvaneh (AWS Senior SA, Strategic Accounts, SF) unchanged but LinkedIn now shows ~12.9 yrs total, just over the 12-yr cap; flag. No removals.
