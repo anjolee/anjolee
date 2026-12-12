@@ -140,3 +140,8 @@
 ## 2026-12-12 06:59 UTC: run 25 (re-check only)
   - No new sourcing (awaiting recruiter's call).
   - Re-checks of delivered Varick round 2: Rohit Deshpande (GenAI FDE, Bay Area), Harry Gao (Decagon agent engineering SF) unchanged. Flags: Angela Yi (IBM Account Technical Leader) is now an MBA candidate at Berkeley Haas, confirm availability; Daniel Nixa (Harvey SWE SF) shows ~17 yrs total, over the 12-yr cap. No removals.
+
+## 2026-12-12 08:59 UTC: run 26 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick round 2: Zachary Keener (Baseten FDE SF), Chandan Hegde (Palantir FDE Palo Alto), Kishore Kumar (Percepta Applied AI NYC), Christine Astoria Manegan (LangChain Deployed Eng NYC) unchanged. No removals.
+  - All 40 rows on the two delivered Varick net-new-20 lists have now been re-checked.
