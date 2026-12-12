@@ -128,3 +128,7 @@
 ## 2026-12-12 00:59 UTC: run 22 (re-check only)
   - No new sourcing (awaiting recruiter's call).
   - Re-checks of delivered Varick net-new-20 round 2: Christopher Nivera (Snowflake Senior AI FDE, built Cortex Agents), Rohan Ramani (Netic, SF, 11 mo) unchanged. Flags: Jake Broekhuizen moved from LangChain Deployed Engineer to Applied Research (LangChain Labs) in May 2026, so his current role is not client-facing; Shariq Mobin (Modal FDE, ex-founder AudioFocus) shows ~15.6 yrs total including PhD. No removals; recruiter to decide.
+
+## 2026-12-12 02:59 UTC: run 23 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick round 2: Joel Johnson (LangChain Deployed Engineer NYC), Michael Vobejda (Percepta Applied AI NYC), Charles Tae Young You (Concourse founding FDE NYC), Sunny Bakhda (HoneyHive founding engineer SF) unchanged. No removals.
