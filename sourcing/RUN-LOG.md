@@ -145,3 +145,6 @@
   - No new sourcing (awaiting recruiter's call).
   - Re-checks of delivered Varick round 2: Zachary Keener (Baseten FDE SF), Chandan Hegde (Palantir FDE Palo Alto), Kishore Kumar (Percepta Applied AI NYC), Christine Astoria Manegan (LangChain Deployed Eng NYC) unchanged. No removals.
   - All 40 rows on the two delivered Varick net-new-20 lists have now been re-checked.
+
+## 2026-12-12 10:59 UTC: run 27 (status only)
+  - No sourcing or re-checks: Varick pool exhausted at current bar and all delivered rows re-checked. Awaiting recruiter decision (broaden bar, Juicebox, resume Clarion/UA, or pause).
