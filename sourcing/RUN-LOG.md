@@ -136,3 +136,7 @@
 ## 2026-12-12 04:59 UTC: run 24 (re-check only)
   - No new sourcing (awaiting recruiter's call).
   - Re-checks of delivered Varick round 2: Anand Chitale (Tomex founding AI engineer SF), Spencer Lang (Serval FDE SF), Justin Chavez (Inkeep Applied AI SF), Tyler Dammann (Detail founding engineer SF) unchanged. No removals.
+
+## 2026-12-12 06:59 UTC: run 25 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick round 2: Rohit Deshpande (GenAI FDE, Bay Area), Harry Gao (Decagon agent engineering SF) unchanged. Flags: Angela Yi (IBM Account Technical Leader) is now an MBA candidate at Berkeley Haas, confirm availability; Daniel Nixa (Harvey SWE SF) shows ~17 yrs total, over the 12-yr cap. No removals.
