@@ -124,3 +124,7 @@
   - No new sourcing (awaiting recruiter's call).
   - Re-checks of delivered Varick net-new-20: Josh Nkoy (Reducto founding SE, SF), Max Poff (StackAI FD AI Engineer NYC), Tahmid Hasan (Sierra Agent Engineer NYC) unchanged. Natnael Kassaw (Deployment Strategist, Brooklyn, ex-BCG) unchanged but LinkedIn shows ~14 yrs total (may count internships); confirm against the 12-yr cap. No removals.
   - All 20 net-new-20 rows have now been re-checked.
+
+## 2026-12-12 00:59 UTC: run 22 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick net-new-20 round 2: Christopher Nivera (Snowflake Senior AI FDE, built Cortex Agents), Rohan Ramani (Netic, SF, 11 mo) unchanged. Flags: Jake Broekhuizen moved from LangChain Deployed Engineer to Applied Research (LangChain Labs) in May 2026, so his current role is not client-facing; Shariq Mobin (Modal FDE, ex-founder AudioFocus) shows ~15.6 yrs total including PhD. No removals; recruiter to decide.
