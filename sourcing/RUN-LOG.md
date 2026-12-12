@@ -132,3 +132,7 @@
 ## 2026-12-12 02:59 UTC: run 23 (re-check only)
   - No new sourcing (awaiting recruiter's call).
   - Re-checks of delivered Varick round 2: Joel Johnson (LangChain Deployed Engineer NYC), Michael Vobejda (Percepta Applied AI NYC), Charles Tae Young You (Concourse founding FDE NYC), Sunny Bakhda (HoneyHive founding engineer SF) unchanged. No removals.
+
+## 2026-12-12 04:59 UTC: run 24 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick round 2: Anand Chitale (Tomex founding AI engineer SF), Spencer Lang (Serval FDE SF), Justin Chavez (Inkeep Applied AI SF), Tyler Dammann (Detail founding engineer SF) unchanged. No removals.
