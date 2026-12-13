@@ -151,3 +151,9 @@
 
 ## Dec 13: Temper FDE (SF) replaces Clarion
 Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and UA paused. No Temper sourcing yet.
+
+## Run 28 (2026-12-13 04:59 UTC): first Temper run
+- Varick: skipped (pool exhausted at current bar, no new segments).
+- Temper: 6 adds (S: Dhruv Adha HappyRobot, Cristina Danita Sierra ex-Loop, Sohan Kshirsagar Cognition via Tusk acq, Preethi Muthukumaran Palantir; A: Quinn Hammel Palantir; B: Ruchika Dongre, downgraded on self-check for a 9-month current stint at the 5-yr cap). 23 cuts (short stints, non-SF, data/platform-only, very recent starts; Harry Gao cut as ex-Paraform employee). Sohan and Ruchika profiles fetched and confirmed.
+- Injected instructions ignored: Jacob Deery, Jordan Tab.
+- Next: Hebbia, Harvey, Merge, Paragon, Stedi, Stord, Flexport, broad YC FDE sweep.

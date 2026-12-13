@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-13 03:17 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-13 05:01 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 0 total, 0 new overnight
+- Temper: 6 total, 6 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
@@ -42,6 +42,12 @@ Last rebuilt 2026-12-13 03:17 UTC. Nothing has been sent to anyone or written to
 
 | Tier | Name | Current | Mo | Yrs | School | Main risk |
 |---|---|---|---|---|---|---|
+| S | [Dhruv Adha](https://www.linkedin.com/in/dhruv-adha-ba5142215) | Forward Deployed Engineer @ HappyRobot | 22 | 1.8 | Georgia Tech, B.S. Computer  | Only ~1 |
+| S | [Cristina Danita](https://www.linkedin.com/in/cristina-danita-5a2176168) | Agent Engineer @ Sierra | 16 | 3.3 | Stanford, B.S. Mathematical  | Sierra is now late-stage (Series E) |
+| S | [Sohan Kshirsagar](https://www.linkedin.com/in/sohankshirsagar) | Forward Deployed Engineer @ Cognition | 11 | 2.9 | Columbia, M.S. Machine Learn | The ~11-month Cognition tenure is explained by the Tusk acquisition (Jan 2026) |
+| S | [Preethi Muthukumaran](https://www.linkedin.com/in/preethi-muthukumaran) | Forward Deployed Software Engineer @ Palantir Technologies | 29 | 2.4 | UC Berkeley, B.S. EECS (2024 | Palantir is her only full-time employer, with no seed-to-Series C startup time |
+| A | [Quinn Hammel](https://www.linkedin.com/in/quinn-hammel-b961891a2) | Forward Deployed Engineer @ Palantir Technologies | 28 | 3.3 | UCLA, B.S. Mathematics of Co | Rainsphere |
+| B | [Ruchika Dongre](https://www.linkedin.com/in/ruchika-dongre) | Agent Engineer @ Sierra | 9 | 4.9 | Cornell, B.S. Computer Scien | Self-check: downgraded A to B |
 
 ## Clarion: new overnight
 
@@ -250,4 +256,10 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
 
 ## Dec 13: Temper FDE (SF) replaces Clarion
 Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and UA paused. No Temper sourcing yet.
+
+## Run 28 (2026-12-13 04:59 UTC): first Temper run
+- Varick: skipped (pool exhausted at current bar, no new segments).
+- Temper: 6 adds (S: Dhruv Adha HappyRobot, Cristina Danita Sierra ex-Loop, Sohan Kshirsagar Cognition via Tusk acq, Preethi Muthukumaran Palantir; A: Quinn Hammel Palantir; B: Ruchika Dongre, downgraded on self-check for a 9-month current stint at the 5-yr cap). 23 cuts (short stints, non-SF, data/platform-only, very recent starts; Harry Gao cut as ex-Paraform employee). Sohan and Ruchika profiles fetched and confirmed.
+- Injected instructions ignored: Jacob Deery, Jordan Tab.
+- Next: Hebbia, Harvey, Merge, Paragon, Stedi, Stord, Flexport, broad YC FDE sweep.
 
