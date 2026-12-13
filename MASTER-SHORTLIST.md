@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-13 11:21 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-13 11:26 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 10 total, 10 new overnight
+- Temper: 24 total, 24 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -49,9 +49,23 @@ Last rebuilt 2026-12-13 11:21 UTC. Nothing has been sent to anyone or written to
 | S | [Henry Knoll](https://www.linkedin.com/in/henry-knoll-3b3a601ab) | Software Engineer @ Loop | 28 | 2.3 | Princeton, BSE Computer Scie | Only ~2 |
 | S | [Sean Kwan](https://www.linkedin.com/in/sean-kwan-98a58b16b) | Software Engineer, Fullstack @ Loop | 22 | 4.3 | UC Berkeley, BS EECS (2022) | Synaptec work leaned backend/data infra |
 | S | [Connor Johnson](https://www.linkedin.com/in/cmj70) | Founding Engineer (employee #1) @ Soff (YC S24) | 22 | 2.1 | Duke University, BS Computer | Before Soff: a 2-month co-founder/CTO stint at Hilmi (Oct-Dec 2024) and a 1-month Antler f |
+| S | [Grace L. (Grace Lee)](https://www.linkedin.com/in/grace-i-lee) | Senior Software Engineer @ Loop (loop.com, freight  | 40 | 3.3 | Brown University, BS Compute | Verified: Verified: SF |
 | A | [Brian Serrata](https://www.linkedin.com/in/brian-d-serrata) | Forward Deployed Engineer @ Rox | 20 | 1.7 | Rice University, BA Computer | About says he is interested in AI/ML, so confirm he does full-stack product work and is no |
 | A | [Nathan Kim](https://www.linkedin.com/in/nathangk) | Software Engineer @ Unify (AI for outbound s | 27 | 2.25 | Stanford University, BS Symb | Degree is Symbolic Systems, not pure CS (CS-adjacent at Stanford) |
 | A | [Cal Wilson](https://www.linkedin.com/in/calwilsn) | Founding Engineer @ Quill AI (YC S23) / Quil | 19 | 1.6 | MIT, BS Computer Science (20 | Self-check: Quill AI is thinly funded ($625K pre-seed), so pedigree rests on MIT CS |
+| A | [Rishi Vimalendran](https://www.linkedin.com/in/rishi-vimalendran) | Software Engineer @ DOSS (AI-native ops/ERP  | 13 | 2.5 | University of Waterloo, BASc | Verified: Verified: SF |
+| A | [Jodie Xiang](https://www.linkedin.com/in/jodie-xiang) | Software Engineer @ Zip (AI procurement plat | 29 | 3.4 | University of Waterloo, Bach | Verified: Verified: SF Bay Area |
+| A | [Aidan Garde](https://www.linkedin.com/in/aidan-garde) | Software Engineer @ Fazeshift (AI accounts-r | 13 | 2.3 | UC Berkeley, BS Computer Sci | Verified: Verified: Fazeshift SWE (SF; AI accounts receivable with ERP/accounting integrat |
+| A | [Cynthia Chen](https://www.linkedin.com/in/chen-cynthia) | Software Engineer (Engineer #5) @ Decagon | 35 | 3.0 | Harvard (CS) | Verified: Verified: SF |
+| A | [Rohan D'Souza](https://www.linkedin.com/in/rohan-d-souza) | Software Engineer @ Decagon | 30 | 4.4 | UC Berkeley (CS + Applied Ma | Verified: Verified: Berkeley, CA (Bay Area) |
+| A | [Jason Xiong (Jason X.)](https://www.linkedin.com/in/j25xiong) | Member of Technical Staff (AI agents) @ Decagon | 17 | 1.4 | University of Waterloo (BCS  | Verified: Verified: SF Bay Area |
+| A | [Bernadette Cheng](https://www.linkedin.com/in/bernadettecheng) | Software Engineer @ Harvey | 16 | 3.4 | University of Waterloo | Verified: Verified: SF; Harvey SWE Aug 2025-present (16 mo); Full Stack Engineer at Heymar |
+| A | [Matthew Zhang](https://www.linkedin.com/in/matthewczhang) | Founding Engineer (first hire) @ Flint AI | 16 | 3.4 | Yale University, BS Computer | Verified: Verified: SF; Yale BS CS (grad 2023); Scale SWE Jul 2023-Aug 2025 (GenAI labelin |
+| A | [Catherine Huang](https://www.linkedin.com/in/me-catherine-huang) | Software Engineer @ Pylon | 13 | 3.8 | University of Michigan, BS C | Verified: Verified: SF; Pylon SWE (Series B, $51M) Nov 2025-present (13 mo); Scale SWE Feb |
+| A | [Katherine Chen](https://www.linkedin.com/in/katherine-chen1) | Founding Engineer @ Cromatic | 15 | 2.3 | Stanford University, BS CS 2 | Verified: Verified: SF Bay Area; Stanford BS CS '23 / MS CS '24; Scale SWE Aug 2024-Aug 20 |
+| A | [Ashley Jung](https://www.linkedin.com/in/ashley-jung) | Founding Engineer @ Domu (YC S24) | 14 | 1.2 | UC Berkeley, BS Computer Sci | Verified: Verified: SF; Berkeley CS 2024 |
+| A | [Kirthi Kumar](https://www.linkedin.com/in/kirthi-kumar) | Product Engineer @ Reducto | 16 | 1.3 | UC Berkeley, BS EECS + Busin | Verified: Verified: SF; Berkeley EECS + Business (M |
+| A | [Jesus Meza](https://www.linkedin.com/in/jesusmero) | Founding Engineer @ Codegen (acquired by Cli | 32 | 2.7 | Stanford, BS Computer Scienc | Verified: Verified: SF Bay Area; Stanford BS CS 2019-2023, MS CS (AI) 2023-2024 |
 
 ## Clarion: new overnight
 
