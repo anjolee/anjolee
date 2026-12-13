@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-13 07:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-13 09:02 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 12 total, 12 new overnight
+- Temper: 17 total, 17 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
@@ -52,8 +52,13 @@ Last rebuilt 2026-12-13 07:02 UTC. Nothing has been sent to anyone or written to
 | A | [Quinn Hammel](https://www.linkedin.com/in/quinn-hammel-b961891a2) | Forward Deployed Engineer @ Palantir Technologies | 28 | 3.3 | UCLA, B.S. Mathematics of Co | Rainsphere |
 | A | [Steven Wu](https://www.linkedin.com/in/stevenwu2019) | Tech Lead, Forward Deployed Engineering @ Retell AI | 23 | 4.0 | Carnegie Mellon, BS Computer | His own posts describe the FDE work as mostly scoping and testing, so probe how much produ |
 | A | [Christian Okokhere](https://www.linkedin.com/in/christianokokhere) | Forward Deployed Engineer (founding FDE) @ Simple AI | 23 | 1.9 | Duke, BS Computer Science (2 | Under 2 yrs full-time, near the floor |
+| A | [Brian Serrata](https://www.linkedin.com/in/brian-d-serrata) | Forward Deployed Engineer @ Rox | 20 | 1.7 | Rice University, BA Computer | About says he is interested in AI/ML, so confirm he does full-stack product work and is no |
 | B | [Ruchika Dongre](https://www.linkedin.com/in/ruchika-dongre) | Agent Engineer @ Sierra | 9 | 4.9 | Cornell, B.S. Computer Scien | Self-check: downgraded A to B |
 | B | [Yuanbo Chen](https://www.linkedin.com/in/yuan-bo) | Forward Deployed Engineer @ Ramp | 12 | 2.2 | UC Berkeley, MEng EECS (2024 | The Endeavor stint was 11 months (Oct 2024-Sep 2025), reason unknown, so a short-tenure fl |
+| B | [Vishal Shenoy](https://www.linkedin.com/in/shenoyvishal) | Founding FDE @ Rox | 18 | 1.5 | UC Davis (degree and major n | A Sep 2025 Rox spotlight says he was 'currently studying at UC Davis', so degree completio |
+| B | [Tyler D'Silva](https://www.linkedin.com/in/tylerdsilva) | Founding Forward Deployed AI Engineering @ Retell AI (YC) | 20 | 2.5 | Simon Fraser University (inf | SafetyKit lasted 6 months (Sep 2024-Mar 2025) and OneCup AI 7 months; the reasons are unkn |
+| B | [Ankur Gupta](https://www.linkedin.com/in/goobta) | Founding Product Engineer @ Pallet | 14 | 5.2 | Worcester Polytechnic Instit | Self-check: about 5 |
+| B | [Paola Noun](https://www.linkedin.com/in/paolanoun) | Software Engineer (Forward Deployed) @ Ramp | 33 | 3.4 | UC Berkeley, BS Computer Sci | Self-check: confirm she is SF-based (Ramp role listed in New York; on-site SF is a dealbre |
 
 ## Clarion: new overnight
 
@@ -274,4 +279,11 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 6 adds. S: Henry Knoll, Sean Kwan, Justin Yao (all Loop, logistics AI). A: Steven Wu (Retell founding FDE, ex-C3 AI, CMU), Christian Okokhere (Simple AI founding FDE, Duke). B: Yuanbo Chen (Ramp FDE, prior 11-mo stint). A profiles fetched and confirmed. 13 cuts; one Paraform employee skipped.
 - Yield: Loop best. Harvey late-stage/NYC, Merge/Stedi/Paragon too senior or remote, defense/autonomy cos no adds.
 - Next: Retell, Simple AI and other voice-agent startups, Ramp FDEs, Rippling, Glean, Flexport, re-check run 28 adds.
+
+## Run 30 (2026-12-13 08:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 5 adds. A: Brian Serrata (Rox FDE, Rice CS; profile fetched). B: Vishal Shenoy (Rox founding FDE, degree unclear), Tyler D'Silva (Retell founding FDE lead, prior 6-mo stint), Ankur Gupta (Pallet founding product eng, ~5.2 yrs), Paola Noun (Ramp founding FDE, Berkeley; confirm SF vs NYC). 16 cuts incl. one current Anthropic employee.
+- Re-checked run 28 adds Dhruv Adha, Cristina Danita, Preethi Muthukumaran: all still valid. No removals.
+- Yield: Rox and Retell best. Bland/Vapi mostly non-CS or short tenure; Tennr NYC; Flexport/Stord too senior.
+- Next: Glean, Rippling, Basis, Unify, Clay, Assort Health; re-check run 29 adds.
 

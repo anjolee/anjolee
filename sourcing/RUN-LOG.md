@@ -163,3 +163,10 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 6 adds. S: Henry Knoll, Sean Kwan, Justin Yao (all Loop, logistics AI). A: Steven Wu (Retell founding FDE, ex-C3 AI, CMU), Christian Okokhere (Simple AI founding FDE, Duke). B: Yuanbo Chen (Ramp FDE, prior 11-mo stint). A profiles fetched and confirmed. 13 cuts; one Paraform employee skipped.
 - Yield: Loop best. Harvey late-stage/NYC, Merge/Stedi/Paragon too senior or remote, defense/autonomy cos no adds.
 - Next: Retell, Simple AI and other voice-agent startups, Ramp FDEs, Rippling, Glean, Flexport, re-check run 28 adds.
+
+## Run 30 (2026-12-13 08:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 5 adds. A: Brian Serrata (Rox FDE, Rice CS; profile fetched). B: Vishal Shenoy (Rox founding FDE, degree unclear), Tyler D'Silva (Retell founding FDE lead, prior 6-mo stint), Ankur Gupta (Pallet founding product eng, ~5.2 yrs), Paola Noun (Ramp founding FDE, Berkeley; confirm SF vs NYC). 16 cuts incl. one current Anthropic employee.
+- Re-checked run 28 adds Dhruv Adha, Cristina Danita, Preethi Muthukumaran: all still valid. No removals.
+- Yield: Rox and Retell best. Bland/Vapi mostly non-CS or short tenure; Tennr NYC; Flexport/Stord too senior.
+- Next: Glean, Rippling, Basis, Unify, Clay, Assort Health; re-check run 29 adds.
