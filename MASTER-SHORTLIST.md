@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-13 05:01 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-13 07:02 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 6 total, 6 new overnight
+- Temper: 12 total, 12 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
@@ -46,8 +46,14 @@ Last rebuilt 2026-12-13 05:01 UTC. Nothing has been sent to anyone or written to
 | S | [Cristina Danita](https://www.linkedin.com/in/cristina-danita-5a2176168) | Agent Engineer @ Sierra | 16 | 3.3 | Stanford, B.S. Mathematical  | Sierra is now late-stage (Series E) |
 | S | [Sohan Kshirsagar](https://www.linkedin.com/in/sohankshirsagar) | Forward Deployed Engineer @ Cognition | 11 | 2.9 | Columbia, M.S. Machine Learn | The ~11-month Cognition tenure is explained by the Tusk acquisition (Jan 2026) |
 | S | [Preethi Muthukumaran](https://www.linkedin.com/in/preethi-muthukumaran) | Forward Deployed Software Engineer @ Palantir Technologies | 29 | 2.4 | UC Berkeley, B.S. EECS (2024 | Palantir is her only full-time employer, with no seed-to-Series C startup time |
+| S | [Henry Knoll](https://www.linkedin.com/in/henry-knoll-3b3a601ab) | Software Engineer @ Loop | 28 | 2.3 | Princeton, BSE Computer Scie | Only ~2 |
+| S | [Sean Kwan](https://www.linkedin.com/in/sean-kwan-98a58b16b) | Software Engineer, Fullstack @ Loop | 22 | 4.3 | UC Berkeley, BS EECS (2022) | Synaptec work leaned backend/data infra |
+| S | [Justin Yao](https://www.linkedin.com/in/justin-yao-329126183) | Software Engineer @ Loop | 42 | 4.2 | UC Berkeley, BA Computer Sci | The 7-month Coinbase stint (Jun 2022-Jan 2023) ended in Coinbase's Jan 2023 layoff window |
 | A | [Quinn Hammel](https://www.linkedin.com/in/quinn-hammel-b961891a2) | Forward Deployed Engineer @ Palantir Technologies | 28 | 3.3 | UCLA, B.S. Mathematics of Co | Rainsphere |
+| A | [Steven Wu](https://www.linkedin.com/in/stevenwu2019) | Tech Lead, Forward Deployed Engineering @ Retell AI | 23 | 4.0 | Carnegie Mellon, BS Computer | His own posts describe the FDE work as mostly scoping and testing, so probe how much produ |
+| A | [Christian Okokhere](https://www.linkedin.com/in/christianokokhere) | Forward Deployed Engineer (founding FDE) @ Simple AI | 23 | 1.9 | Duke, BS Computer Science (2 | Under 2 yrs full-time, near the floor |
 | B | [Ruchika Dongre](https://www.linkedin.com/in/ruchika-dongre) | Agent Engineer @ Sierra | 9 | 4.9 | Cornell, B.S. Computer Scien | Self-check: downgraded A to B |
+| B | [Yuanbo Chen](https://www.linkedin.com/in/yuan-bo) | Forward Deployed Engineer @ Ramp | 12 | 2.2 | UC Berkeley, MEng EECS (2024 | The Endeavor stint was 11 months (Oct 2024-Sep 2025), reason unknown, so a short-tenure fl |
 
 ## Clarion: new overnight
 
@@ -262,4 +268,10 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 6 adds (S: Dhruv Adha HappyRobot, Cristina Danita Sierra ex-Loop, Sohan Kshirsagar Cognition via Tusk acq, Preethi Muthukumaran Palantir; A: Quinn Hammel Palantir; B: Ruchika Dongre, downgraded on self-check for a 9-month current stint at the 5-yr cap). 23 cuts (short stints, non-SF, data/platform-only, very recent starts; Harry Gao cut as ex-Paraform employee). Sohan and Ruchika profiles fetched and confirmed.
 - Injected instructions ignored: Jacob Deery, Jordan Tab.
 - Next: Hebbia, Harvey, Merge, Paragon, Stedi, Stord, Flexport, broad YC FDE sweep.
+
+## Run 29 (2026-12-13 06:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 6 adds. S: Henry Knoll, Sean Kwan, Justin Yao (all Loop, logistics AI). A: Steven Wu (Retell founding FDE, ex-C3 AI, CMU), Christian Okokhere (Simple AI founding FDE, Duke). B: Yuanbo Chen (Ramp FDE, prior 11-mo stint). A profiles fetched and confirmed. 13 cuts; one Paraform employee skipped.
+- Yield: Loop best. Harvey late-stage/NYC, Merge/Stedi/Paragon too senior or remote, defense/autonomy cos no adds.
+- Next: Retell, Simple AI and other voice-agent startups, Ramp FDEs, Rippling, Glean, Flexport, re-check run 28 adds.
 

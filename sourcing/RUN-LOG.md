@@ -157,3 +157,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 6 adds (S: Dhruv Adha HappyRobot, Cristina Danita Sierra ex-Loop, Sohan Kshirsagar Cognition via Tusk acq, Preethi Muthukumaran Palantir; A: Quinn Hammel Palantir; B: Ruchika Dongre, downgraded on self-check for a 9-month current stint at the 5-yr cap). 23 cuts (short stints, non-SF, data/platform-only, very recent starts; Harry Gao cut as ex-Paraform employee). Sohan and Ruchika profiles fetched and confirmed.
 - Injected instructions ignored: Jacob Deery, Jordan Tab.
 - Next: Hebbia, Harvey, Merge, Paragon, Stedi, Stord, Flexport, broad YC FDE sweep.
+
+## Run 29 (2026-12-13 06:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 6 adds. S: Henry Knoll, Sean Kwan, Justin Yao (all Loop, logistics AI). A: Steven Wu (Retell founding FDE, ex-C3 AI, CMU), Christian Okokhere (Simple AI founding FDE, Duke). B: Yuanbo Chen (Ramp FDE, prior 11-mo stint). A profiles fetched and confirmed. 13 cuts; one Paraform employee skipped.
+- Yield: Loop best. Harvey late-stage/NYC, Merge/Stedi/Paragon too senior or remote, defense/autonomy cos no adds.
+- Next: Retell, Simple AI and other voice-agent startups, Ramp FDEs, Rippling, Glean, Flexport, re-check run 28 adds.
