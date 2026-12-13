@@ -170,3 +170,10 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Re-checked run 28 adds Dhruv Adha, Cristina Danita, Preethi Muthukumaran: all still valid. No removals.
 - Yield: Rox and Retell best. Bland/Vapi mostly non-CS or short tenure; Tennr NYC; Flexport/Stord too senior.
 - Next: Glean, Rippling, Basis, Unify, Clay, Assort Health; re-check run 29 adds.
+
+## Run 31 (2026-12-13 10:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 6 adds. S: Connor Johnson (Soff employee #1, YC S24 supply chain, Duke CS). A: Nathan Kim (Unify, Stanford SymSys), Cal Wilson (Quill AI founding eng, MIT CS; thin funding). B: Noah Czelusta (Unify, Columbia CS; downgraded, says not looking), Joey Zhao (5 mo into founding role at Optimized), Sohan Kancherla (Penciled founding eng, UIUC MS). Nathan and Cal profiles fetched. 17 cuts.
+- Re-checked run 29 adds Henry Knoll, Justin Yao, Yuanbo Chen: all still valid. No removals.
+- Yield: small SF supply-chain/procurement AI startups best. Glean, Distyl, Assort, Hello Patient, Basis nothing usable.
+- Next: Sourcerer, TradeForm, Envoy AI, Nuvocargo, Turvo, Rippling, Clay, Hightouch.

@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-13 09:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-13 11:01 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 17 total, 17 new overnight
+- Temper: 23 total, 23 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
@@ -49,16 +49,22 @@ Last rebuilt 2026-12-13 09:02 UTC. Nothing has been sent to anyone or written to
 | S | [Henry Knoll](https://www.linkedin.com/in/henry-knoll-3b3a601ab) | Software Engineer @ Loop | 28 | 2.3 | Princeton, BSE Computer Scie | Only ~2 |
 | S | [Sean Kwan](https://www.linkedin.com/in/sean-kwan-98a58b16b) | Software Engineer, Fullstack @ Loop | 22 | 4.3 | UC Berkeley, BS EECS (2022) | Synaptec work leaned backend/data infra |
 | S | [Justin Yao](https://www.linkedin.com/in/justin-yao-329126183) | Software Engineer @ Loop | 42 | 4.2 | UC Berkeley, BA Computer Sci | The 7-month Coinbase stint (Jun 2022-Jan 2023) ended in Coinbase's Jan 2023 layoff window |
+| S | [Connor Johnson](https://www.linkedin.com/in/cmj70) | Founding Engineer (employee #1) @ Soff (YC S24) | 22 | 2.1 | Duke University, BS Computer | Before Soff: a 2-month co-founder/CTO stint at Hilmi (Oct-Dec 2024) and a 1-month Antler f |
 | A | [Quinn Hammel](https://www.linkedin.com/in/quinn-hammel-b961891a2) | Forward Deployed Engineer @ Palantir Technologies | 28 | 3.3 | UCLA, B.S. Mathematics of Co | Rainsphere |
 | A | [Steven Wu](https://www.linkedin.com/in/stevenwu2019) | Tech Lead, Forward Deployed Engineering @ Retell AI | 23 | 4.0 | Carnegie Mellon, BS Computer | His own posts describe the FDE work as mostly scoping and testing, so probe how much produ |
 | A | [Christian Okokhere](https://www.linkedin.com/in/christianokokhere) | Forward Deployed Engineer (founding FDE) @ Simple AI | 23 | 1.9 | Duke, BS Computer Science (2 | Under 2 yrs full-time, near the floor |
 | A | [Brian Serrata](https://www.linkedin.com/in/brian-d-serrata) | Forward Deployed Engineer @ Rox | 20 | 1.7 | Rice University, BA Computer | About says he is interested in AI/ML, so confirm he does full-stack product work and is no |
+| A | [Nathan Kim](https://www.linkedin.com/in/nathangk) | Software Engineer @ Unify (AI for outbound s | 27 | 2.25 | Stanford University, BS Symb | Degree is Symbolic Systems, not pure CS (CS-adjacent at Stanford) |
+| A | [Cal Wilson](https://www.linkedin.com/in/calwilsn) | Founding Engineer @ Quill AI (YC S23) / Quil | 19 | 1.6 | MIT, BS Computer Science (20 | Self-check: Quill AI is thinly funded ($625K pre-seed), so pedigree rests on MIT CS |
 | B | [Ruchika Dongre](https://www.linkedin.com/in/ruchika-dongre) | Agent Engineer @ Sierra | 9 | 4.9 | Cornell, B.S. Computer Scien | Self-check: downgraded A to B |
 | B | [Yuanbo Chen](https://www.linkedin.com/in/yuan-bo) | Forward Deployed Engineer @ Ramp | 12 | 2.2 | UC Berkeley, MEng EECS (2024 | The Endeavor stint was 11 months (Oct 2024-Sep 2025), reason unknown, so a short-tenure fl |
 | B | [Vishal Shenoy](https://www.linkedin.com/in/shenoyvishal) | Founding FDE @ Rox | 18 | 1.5 | UC Davis (degree and major n | A Sep 2025 Rox spotlight says he was 'currently studying at UC Davis', so degree completio |
 | B | [Tyler D'Silva](https://www.linkedin.com/in/tylerdsilva) | Founding Forward Deployed AI Engineering @ Retell AI (YC) | 20 | 2.5 | Simon Fraser University (inf | SafetyKit lasted 6 months (Sep 2024-Mar 2025) and OneCup AI 7 months; the reasons are unkn |
 | B | [Ankur Gupta](https://www.linkedin.com/in/goobta) | Founding Product Engineer @ Pallet | 14 | 5.2 | Worcester Polytechnic Instit | Self-check: about 5 |
 | B | [Paola Noun](https://www.linkedin.com/in/paolanoun) | Software Engineer (Forward Deployed) @ Ramp | 33 | 3.4 | UC Berkeley, BS Computer Sci | Self-check: confirm she is SF-based (Ramp role listed in New York; on-site SF is a dealbre |
+| B | [Noah Czelusta](https://www.linkedin.com/in/noah-czelusta) | Product Engineer @ Unify (Series B) | 35 | 2.9 | Columbia University, BS Comp | Self-check: downgraded A to B; profile says not currently looking |
+| B | [Joey Zhao](https://www.linkedin.com/in/joeyzhao123) | Founding Engineer @ Optimized (AI digital wo | 5 | 2.4 | UC Berkeley, BA Computer Sci | Current role is under 12 months (5 months), the main reason for tier B |
+| B | [Sohan Kancherla](https://www.linkedin.com/in/sohan-kancherla) | Founding Software Engineer @ Penciled (YC W24), AI fr | 23 | 3.0 | UIUC, MS Computer Science (2 | Pedigree rests mainly on the UIUC master's; Penciled's backers beyond YC are unknown |
 
 ## Clarion: new overnight
 
@@ -286,4 +292,11 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Re-checked run 28 adds Dhruv Adha, Cristina Danita, Preethi Muthukumaran: all still valid. No removals.
 - Yield: Rox and Retell best. Bland/Vapi mostly non-CS or short tenure; Tennr NYC; Flexport/Stord too senior.
 - Next: Glean, Rippling, Basis, Unify, Clay, Assort Health; re-check run 29 adds.
+
+## Run 31 (2026-12-13 10:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 6 adds. S: Connor Johnson (Soff employee #1, YC S24 supply chain, Duke CS). A: Nathan Kim (Unify, Stanford SymSys), Cal Wilson (Quill AI founding eng, MIT CS; thin funding). B: Noah Czelusta (Unify, Columbia CS; downgraded, says not looking), Joey Zhao (5 mo into founding role at Optimized), Sohan Kancherla (Penciled founding eng, UIUC MS). Nathan and Cal profiles fetched. 17 cuts.
+- Re-checked run 29 adds Henry Knoll, Justin Yao, Yuanbo Chen: all still valid. No removals.
+- Yield: small SF supply-chain/procurement AI startups best. Glean, Distyl, Assort, Hello Patient, Basis nothing usable.
+- Next: Sourcerer, TradeForm, Envoy AI, Nuvocargo, Turvo, Rippling, Clay, Hightouch.
 
