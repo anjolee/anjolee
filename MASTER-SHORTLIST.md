@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-13 11:26 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-13 11:32 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 24 total, 24 new overnight
+- Temper: 28 total, 28 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -50,6 +50,7 @@ Last rebuilt 2026-12-13 11:26 UTC. Nothing has been sent to anyone or written to
 | S | [Sean Kwan](https://www.linkedin.com/in/sean-kwan-98a58b16b) | Software Engineer, Fullstack @ Loop | 22 | 4.3 | UC Berkeley, BS EECS (2022) | Synaptec work leaned backend/data infra |
 | S | [Connor Johnson](https://www.linkedin.com/in/cmj70) | Founding Engineer (employee #1) @ Soff (YC S24) | 22 | 2.1 | Duke University, BS Computer | Before Soff: a 2-month co-founder/CTO stint at Hilmi (Oct-Dec 2024) and a 1-month Antler f |
 | S | [Grace L. (Grace Lee)](https://www.linkedin.com/in/grace-i-lee) | Senior Software Engineer @ Loop (loop.com, freight  | 40 | 3.3 | Brown University, BS Compute | Verified: Verified: SF |
+| S | [Carter Sullivan](https://linkedin.com/in/carter-sullivan) | Software Engineer @ Campfire (AI-native ERP, | 14 | 2.4 | Dartmouth College, BA CS sum | Verified: Verified: SWE at Campfire (AI-native ERP, SF, YC/Accel, $108M) since Oct 2025 (1 |
 | A | [Brian Serrata](https://www.linkedin.com/in/brian-d-serrata) | Forward Deployed Engineer @ Rox | 20 | 1.7 | Rice University, BA Computer | About says he is interested in AI/ML, so confirm he does full-stack product work and is no |
 | A | [Nathan Kim](https://www.linkedin.com/in/nathangk) | Software Engineer @ Unify (AI for outbound s | 27 | 2.25 | Stanford University, BS Symb | Degree is Symbolic Systems, not pure CS (CS-adjacent at Stanford) |
 | A | [Cal Wilson](https://www.linkedin.com/in/calwilsn) | Founding Engineer @ Quill AI (YC S23) / Quil | 19 | 1.6 | MIT, BS Computer Science (20 | Self-check: Quill AI is thinly funded ($625K pre-seed), so pedigree rests on MIT CS |
@@ -66,6 +67,9 @@ Last rebuilt 2026-12-13 11:26 UTC. Nothing has been sent to anyone or written to
 | A | [Ashley Jung](https://www.linkedin.com/in/ashley-jung) | Founding Engineer @ Domu (YC S24) | 14 | 1.2 | UC Berkeley, BS Computer Sci | Verified: Verified: SF; Berkeley CS 2024 |
 | A | [Kirthi Kumar](https://www.linkedin.com/in/kirthi-kumar) | Product Engineer @ Reducto | 16 | 1.3 | UC Berkeley, BS EECS + Busin | Verified: Verified: SF; Berkeley EECS + Business (M |
 | A | [Jesus Meza](https://www.linkedin.com/in/jesusmero) | Founding Engineer @ Codegen (acquired by Cli | 32 | 2.7 | Stanford, BS Computer Scienc | Verified: Verified: SF Bay Area; Stanford BS CS 2019-2023, MS CS (AI) 2023-2024 |
+| A | [Achintya Rajan](https://linkedin.com/in/achintya-rajan) | Software Engineer @ Maxima (agentic accounti | 14 | 1.2 | UIUC, BS CS & Chemistry (202 | Verified: Verified: SWE at Maxima (agentic accounting close that connects to customers' ER |
+| A | [Brandon Ring](https://www.linkedin.com/in/brandon-ring1) | Founding Engineer @ Cambio | 54 | 2.5 | Stanford, CS (AI) + Manageme | Verified: Verified: founding engineer at Cambio (YC S22; $18M Series A led by Maverick in  |
+| A | [Ernest McCarter](https://www.linkedin.com/in/ernest-mccarter) | Founding Engineer @ General Translation | 25 | 2.3 | Princeton, AB Computer Scien | Verified: Verified: founding engineer at General Translation (SF) since Nov 2024 (25 mo),  |
 
 ## Clarion: new overnight
 
@@ -300,4 +304,10 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Re-checked run 29 adds Henry Knoll, Justin Yao, Yuanbo Chen: all still valid. No removals.
 - Yield: small SF supply-chain/procurement AI startups best. Glean, Distyl, Assort, Hello Patient, Basis nothing usable.
 - Next: Sourcerer, TradeForm, Envoy AI, Nuvocargo, Turvo, Rippling, Clay, Hightouch.
+
+## Dec 13 ~11:00-11:40 UTC: Temper push to 50 (recruiter request)
+- Strict audit of the 23 existing: kept 10, removed 13 (short stints, gaps, NYC, over 5 yrs, not looking, weak pedigree, frontend/infra). Logged in removed.csv.
+- 10 sourcing batches (logistics, AI FDE teams, Palantir alumni, YC sweep, vertical AI, school sweep, integrations, yielding cos, VC portfolio, devtools). Every add re-fetched by an independent verifier.
+- Verified adds: 14 (batches 1-4) + 4 (batches 5-7; Yang Zhou dropped as infra-leaning). Temper now 28 strong.
+- Exa ran out of credits ~11:30 UTC. 20 sourced-but-unverified people are parked in sourcing/temper/pending_verify.md; verify after top-up before adding.
 

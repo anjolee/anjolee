@@ -177,3 +177,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Re-checked run 29 adds Henry Knoll, Justin Yao, Yuanbo Chen: all still valid. No removals.
 - Yield: small SF supply-chain/procurement AI startups best. Glean, Distyl, Assort, Hello Patient, Basis nothing usable.
 - Next: Sourcerer, TradeForm, Envoy AI, Nuvocargo, Turvo, Rippling, Clay, Hightouch.
+
+## Dec 13 ~11:00-11:40 UTC: Temper push to 50 (recruiter request)
+- Strict audit of the 23 existing: kept 10, removed 13 (short stints, gaps, NYC, over 5 yrs, not looking, weak pedigree, frontend/infra). Logged in removed.csv.
+- 10 sourcing batches (logistics, AI FDE teams, Palantir alumni, YC sweep, vertical AI, school sweep, integrations, yielding cos, VC portfolio, devtools). Every add re-fetched by an independent verifier.
+- Verified adds: 14 (batches 1-4) + 4 (batches 5-7; Yang Zhou dropped as infra-leaning). Temper now 28 strong.
+- Exa ran out of credits ~11:30 UTC. 20 sourced-but-unverified people are parked in sourcing/temper/pending_verify.md; verify after top-up before adding.
