@@ -148,3 +148,6 @@
 
 ## 2026-12-12 10:59 UTC: run 27 (status only)
   - No sourcing or re-checks: Varick pool exhausted at current bar and all delivered rows re-checked. Awaiting recruiter decision (broaden bar, Juicebox, resume Clarion/UA, or pause).
+
+## Dec 13: Temper FDE (SF) replaces Clarion
+Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and UA paused. No Temper sourcing yet.

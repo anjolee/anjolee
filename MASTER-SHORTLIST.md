@@ -1,9 +1,10 @@
-# Master shortlist: Varick Senior FDE (SF), Clarion FDE (NYC), United Accountants Founding FDE (NYC)
+# Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-11 13:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-13 03:17 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Clarion: 117 total, 36 new overnight
+- Temper: 0 total, 0 new overnight
+- Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 4
 
@@ -36,6 +37,11 @@ Last rebuilt 2026-12-11 13:02 UTC. Nothing has been sent to anyone or written to
 | B | [Ajay Kallepalli](https://linkedin.com/in/ajaykallepalli) | AI Engineer (headline: Senior SWE, Agent @ PwC | 16 | 4.5 | UCLA BS Statistics + BA Econ | His PwC role has no description, so client-facing work is unverified and must be screened |
 | B | [Dinc Basar](https://linkedin.com/in/dincbasar) | Tech Lead, FDE @ Snowflake | 14 | 6.4 | Carnegie Mellon University ( | Profile has no explicit LLM/agent bullets, so agent work is inferred from the Snowflake AI |
 | B | [Joseph Yang](https://linkedin.com/in/-joseph-yang) | Field Engineer @ Cursor (Anysphere; Linke | 10 | 6.0 | University of Illinois Urban | Three straight stints of 9-12 months (two founder stints, then Cursor at 10 mo), so close  |
+
+## Temper: new overnight
+
+| Tier | Name | Current | Mo | Yrs | School | Main risk |
+|---|---|---|---|---|---|---|
 
 ## Clarion: new overnight
 
@@ -189,4 +195,59 @@ Earlier lists (already delivered) are in the Varick (all) and Clarion (all) tabs
   - Both segments exhausted. Revisit Scale 2025 FDE joiners and Databricks AI FDEs in mid-2027.
   - Re-checks: Andrew Jeffers (FurtherAI FDE, SF), Elaine Tran (Sierra SF confirmed, Jan 2025 start) pass. No removals.
   - Next: recruiter decision needed on broadening (12-yr cap for ex-founders, PM-only profiles, non-top-30 with strong FDE work such as Evan Chen) or a Juicebox source.
+
+## 2026-12-11 12:59 UTC: run 16 (Varick only, single agent; Clarion and UA paused)
+  - Varick: SF deployed/field engineers at Cognition, Decagon, Cursor, Harvey, ElevenLabs, Retell, Bland, Vapi, Hebbia, Rillet, Basis, Writer, Mistral, Cohere, Perplexity, Replit. Add: Joseph Yang (B, Cursor Field Engineer SF 10 mo, enterprise coding-agent deployments; two-time AI founder (PearX W24); ex-Amazon SWE 3.4 yrs; UIUC EE; last three roles 9-12 mo each, confirm founder work).
+  - Paul Davis re-reviewed: still rejected (8 mo in role after a 5-mo gap, no top-30 school, Foundry data work without LLM shipping, work auth unclear).
+  - Most 2026 hires at these companies reach 12 months in Q1-Q2 2027; revisit then.
+  - AI-directed text ignored: Kody Low.
+  - No re-checks this run.
+
+## 2026-12-11 14:59 UTC: run 17 (re-check only)
+  - No new sourcing: the Varick SF pool at the current bar is exhausted (runs 13-16 yielded 1-4 each, mostly 1). Waiting on the recruiter's call on broadening or a new source.
+  - Re-checks of delivered Varick net-new-20 A-tiers: Tom Kimbrell (Stuut FDE NYC, relocator), Andy Spezzatti (Zapier Senior Applied AI SF, EB1A green card), Jeremy Berkowitz (Distyl AI Strategist NYC, relocator), Suren Gunturu (AWS GenAI Innovation Center, Data Scientist II title) all unchanged. No removals. Note: Suren's title is Data Scientist, which the HM says is not landing; recruiter may want to deprioritize.
+
+## 2026-12-11 16:59 UTC: run 18 (re-check only)
+  - No new sourcing (Varick pool exhausted at current bar; awaiting recruiter's call).
+  - Re-checks of delivered Varick net-new-20 A-tiers: Abhilash B. (AWS Deep Learning Architect, customer GenAI work, Santa Clara), Benjamin Danek (Palantir FD AI Engineer NYC since Nov 2025; About still has AI-directed text, ignored), Mateusz Cikowski (Scale FDE NYC since Dec 2025) unchanged. Raj Khare: still at Rogo (9 mo) but headline now reads "Founder at Offset"; may be starting a company, flag before outreach. No removals.
+
+## 2026-12-11 18:59 UTC: run 19 (re-check only)
+  - No new sourcing (awaiting recruiter's call on broadening or a new source).
+  - Re-checks of delivered Varick net-new-20: Joshua R. (Palantir FDE NYC since Jul 2022), Alan Wu (Sierra Agent Engineer NYC since Dec 2025), Patrick Hompe (Percheron founding AI deployment lead NYC, ex-Palantir), Kara Yang (AWS GenAI/agentic, Bay Area) unchanged. No removals.
+
+## 2026-12-11 20:59 UTC: run 20 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick net-new-20: Gunguk Kim (Decagon Agent PM NYC), Shashank Venkat (Decagon Agent PM NYC), Aidan Donohue (Rogo Senior AI Engineer NYC) unchanged. Badi Parvaneh (AWS Senior SA, Strategic Accounts, SF) unchanged but LinkedIn now shows ~12.9 yrs total, just over the 12-yr cap; flag. No removals.
+
+## 2026-12-11 22:59 UTC: run 21 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick net-new-20: Josh Nkoy (Reducto founding SE, SF), Max Poff (StackAI FD AI Engineer NYC), Tahmid Hasan (Sierra Agent Engineer NYC) unchanged. Natnael Kassaw (Deployment Strategist, Brooklyn, ex-BCG) unchanged but LinkedIn shows ~14 yrs total (may count internships); confirm against the 12-yr cap. No removals.
+  - All 20 net-new-20 rows have now been re-checked.
+
+## 2026-12-12 00:59 UTC: run 22 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick net-new-20 round 2: Christopher Nivera (Snowflake Senior AI FDE, built Cortex Agents), Rohan Ramani (Netic, SF, 11 mo) unchanged. Flags: Jake Broekhuizen moved from LangChain Deployed Engineer to Applied Research (LangChain Labs) in May 2026, so his current role is not client-facing; Shariq Mobin (Modal FDE, ex-founder AudioFocus) shows ~15.6 yrs total including PhD. No removals; recruiter to decide.
+
+## 2026-12-12 02:59 UTC: run 23 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick round 2: Joel Johnson (LangChain Deployed Engineer NYC), Michael Vobejda (Percepta Applied AI NYC), Charles Tae Young You (Concourse founding FDE NYC), Sunny Bakhda (HoneyHive founding engineer SF) unchanged. No removals.
+
+## 2026-12-12 04:59 UTC: run 24 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick round 2: Anand Chitale (Tomex founding AI engineer SF), Spencer Lang (Serval FDE SF), Justin Chavez (Inkeep Applied AI SF), Tyler Dammann (Detail founding engineer SF) unchanged. No removals.
+
+## 2026-12-12 06:59 UTC: run 25 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick round 2: Rohit Deshpande (GenAI FDE, Bay Area), Harry Gao (Decagon agent engineering SF) unchanged. Flags: Angela Yi (IBM Account Technical Leader) is now an MBA candidate at Berkeley Haas, confirm availability; Daniel Nixa (Harvey SWE SF) shows ~17 yrs total, over the 12-yr cap. No removals.
+
+## 2026-12-12 08:59 UTC: run 26 (re-check only)
+  - No new sourcing (awaiting recruiter's call).
+  - Re-checks of delivered Varick round 2: Zachary Keener (Baseten FDE SF), Chandan Hegde (Palantir FDE Palo Alto), Kishore Kumar (Percepta Applied AI NYC), Christine Astoria Manegan (LangChain Deployed Eng NYC) unchanged. No removals.
+  - All 40 rows on the two delivered Varick net-new-20 lists have now been re-checked.
+
+## 2026-12-12 10:59 UTC: run 27 (status only)
+  - No sourcing or re-checks: Varick pool exhausted at current bar and all delivered rows re-checked. Awaiting recruiter decision (broaden bar, Juicebox, resume Clarion/UA, or pause).
+
+## Dec 13: Temper FDE (SF) replaces Clarion
+Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and UA paused. No Temper sourcing yet.
 
