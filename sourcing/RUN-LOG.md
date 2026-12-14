@@ -233,3 +233,8 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 1 add, profile fetched. A: Tarush Govil (Ascend SWE 20 mo, insurance financial-ops platform; prior Cottage first full-stack engineer 14 mo; CMU ECE). Batch 26 segment: Waterloo/CMU/UIUC/GT/Michigan/UT grads at integrations-heavy Seed-C SF startups. 14 cuts; near miss Anson He (Agave, Waterloo 2025, location shows Ontario).
 - Re-checked Carter Sullivan, Achintya Rajan, Brandon Ring, Ernest McCarter: all still valid. No removals.
 - Next: integration-API companies (Finch, Check, Forage, Unified.to, Truework alumni).
+
+## Run 40 (2026-12-14 18:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 1 add, profile fetched. A: Max Stoumen (Miter Platform & Integrations 15 mo, Series B construction payroll; Seam universal IoT API 25 mo; no CS degree, flagged). Batch 27 segment: unified-API/integration platforms. Jason Gill (Finch) rejected again on recheck. 28 cuts.
+- Re-checked Kenneth Liou, Tommy Yang, Yanchen Ma, Ajay Krishnamurthy: all still valid. No removals.
