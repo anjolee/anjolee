@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 01:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 01:08 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 38 total, 38 new overnight
+- Temper: 42 total, 42 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -51,6 +51,8 @@ Last rebuilt 2026-12-14 01:02 UTC. Nothing has been sent to anyone or written to
 | S | [Connor Johnson](https://www.linkedin.com/in/cmj70) | Founding Engineer (employee #1) @ Soff (YC S24) | 22 | 2.1 | Duke University, BS Computer | Before Soff: a 2-month co-founder/CTO stint at Hilmi (Oct-Dec 2024) and a 1-month Antler f |
 | S | [Grace L. (Grace Lee)](https://www.linkedin.com/in/grace-i-lee) | Senior Software Engineer @ Loop (loop.com, freight  | 40 | 3.3 | Brown University, BS Compute | Verified: Verified: SF |
 | S | [Carter Sullivan](https://linkedin.com/in/carter-sullivan) | Software Engineer @ Campfire (AI-native ERP, | 14 | 2.4 | Dartmouth College, BA CS sum | Verified: Verified: SWE at Campfire (AI-native ERP, SF, YC/Accel, $108M) since Oct 2025 (1 |
+| S | [Aishwarya Sarangu](https://www.linkedin.com/in/aishwarya-sarangu) | Full Stack Developer (headline: Founding @ BackOps | 16 | 4.5 | Columbia MS CS 2022; NIT Tri | Verified Dec 14: Verified: SF; full-stack developer at BackOps since Aug 2025 (16 mo); hea |
+| S | [Varoon Enjeti](https://www.linkedin.com/in/varoonenjeti) | Software Engineer, Full Stack (Core Plat @ Heliux | 17 | 1.4 | Northwestern BA CS 2025 | Verified Dec 14: Verified: SF; full-stack engineer on core platform at Heliux since Jul 20 |
 | A | [Brian Serrata](https://www.linkedin.com/in/brian-d-serrata) | Forward Deployed Engineer @ Rox | 20 | 1.7 | Rice University, BA Computer | About says he is interested in AI/ML, so confirm he does full-stack product work and is no |
 | A | [Nathan Kim](https://www.linkedin.com/in/nathangk) | Software Engineer @ Unify (AI for outbound s | 27 | 2.25 | Stanford University, BS Symb | Degree is Symbolic Systems, not pure CS (CS-adjacent at Stanford) |
 | A | [Cal Wilson](https://www.linkedin.com/in/calwilsn) | Founding Engineer @ Quill AI (YC S23) / Quil | 19 | 1.6 | MIT, BS Computer Science (20 | Self-check: Quill AI is thinly funded ($625K pre-seed), so pedigree rests on MIT CS |
@@ -80,6 +82,8 @@ Last rebuilt 2026-12-14 01:02 UTC. Nothing has been sent to anyone or written to
 | A | [Advait Maybhate](https://www.linkedin.com/in/advait-m) | Software Engineer (Agents) @ Warp | 47 | 3.9 | University of Waterloo, BCS  | Verified Dec 14: Warp's client is native Rust, not TS/React/Postgres web full-stack, so he |
 | A | [Mayank Shouche](https://www.linkedin.com/in/mayankshouche) | Founding Backend Engineer @ Mintlify | 32 | 4.4 | UT Austin, BS Electrical & C | Verified Dec 14: Title says backend, so confirm he does full-stack/product work at Mintlif |
 | A | [Patrick Foster](https://www.linkedin.com/in/patrickrfoster) | Software Engineer @ Mintlify | 14 | 2.5 | University of Iowa, CS (2021 | Verified Dec 14: Job-hop pattern: Netflix 5 months (Jun-Nov 2024, left to found Invo), Inv |
+| A | [Krish Mehta](https://www.linkedin.com/in/krishthefish) | Founding Engineer, Listen Twins @ Listen Labs | 15 | 2.6 | Caltech (BS CS + Business, E | Verified Dec 14: Verified: SF; founding engineer of the Listen Twins product line at Liste |
+| A | [Travis Senf](https://www.linkedin.com/in/travis-senf-bb3b27168) | Software Engineer @ Salient | 17 | 1.4 | Stanford (BS CS 2024, MS CS/ | Verified Dec 14: Verified: SF Bay Area; SWE at Salient (a16z-backed, $60 |
 
 ## Clarion: new overnight
 
