@@ -1,6 +1,6 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 21:01 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 23:02 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
 - Temper: 55 total, 55 new overnight
@@ -397,4 +397,10 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Varick: skipped (pool exhausted).
 - Temper: 0 adds. Batch 28 segment: healthcare-admin/EHR/claims integration startups. 31 cuts. Near miss: Abdul El-Saied (Assort Health 20 mo, Berkeley EECS; ~3-yr gap before FT, ~1.7 FT yrs).
 - Re-checked Daniel Fleming, Amanda Yao, Ollie Elmgren, Advait Maybhate: all still valid. No removals.
+
+## Run 42 (2026-12-14 22:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 0 adds. Batch 29 segment: energy/utilities/climate/EV-charging software. One candidate, Archisha M. (Reunion 25 mo, UIUC CS), cut on self-check as a weak fit: thinly funded seed ($2.9M), tax-credit marketplace rather than integrations, Cisco work was frontend prototyping. 22 other cuts. Near misses for a manual look: Lam Nguyen (AmpUp), Alexis Packer (Atrium).
+- Re-checked Mayank Shouche, Patrick Foster: still valid. No removals.
+- Note: last 6 batches yielded ~1 add each; most remaining segments are thin at this bar.
 
