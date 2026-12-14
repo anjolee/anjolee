@@ -238,3 +238,8 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Varick: skipped (pool exhausted).
 - Temper: 1 add, profile fetched. A: Max Stoumen (Miter Platform & Integrations 15 mo, Series B construction payroll; Seam universal IoT API 25 mo; no CS degree, flagged). Batch 27 segment: unified-API/integration platforms. Jason Gill (Finch) rejected again on recheck. 28 cuts.
 - Re-checked Kenneth Liou, Tommy Yang, Yanchen Ma, Ajay Krishnamurthy: all still valid. No removals.
+
+## Run 41 (2026-12-14 20:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 0 adds. Batch 28 segment: healthcare-admin/EHR/claims integration startups. 31 cuts. Near miss: Abdul El-Saied (Assort Health 20 mo, Berkeley EECS; ~3-yr gap before FT, ~1.7 FT yrs).
+- Re-checked Daniel Fleming, Amanda Yao, Ollie Elmgren, Advait Maybhate: all still valid. No removals.
