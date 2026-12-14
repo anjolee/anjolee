@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 01:08 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 01:12 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 42 total, 42 new overnight
+- Temper: 44 total, 44 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -53,6 +53,7 @@ Last rebuilt 2026-12-14 01:08 UTC. Nothing has been sent to anyone or written to
 | S | [Carter Sullivan](https://linkedin.com/in/carter-sullivan) | Software Engineer @ Campfire (AI-native ERP, | 14 | 2.4 | Dartmouth College, BA CS sum | Verified: Verified: SWE at Campfire (AI-native ERP, SF, YC/Accel, $108M) since Oct 2025 (1 |
 | S | [Aishwarya Sarangu](https://www.linkedin.com/in/aishwarya-sarangu) | Full Stack Developer (headline: Founding @ BackOps | 16 | 4.5 | Columbia MS CS 2022; NIT Tri | Verified Dec 14: Verified: SF; full-stack developer at BackOps since Aug 2025 (16 mo); hea |
 | S | [Varoon Enjeti](https://www.linkedin.com/in/varoonenjeti) | Software Engineer, Full Stack (Core Plat @ Heliux | 17 | 1.4 | Northwestern BA CS 2025 | Verified Dec 14: Verified: SF; full-stack engineer on core platform at Heliux since Jul 20 |
+| S | [Nolan Krutonog](https://www.linkedin.com/in/nolankrutonog) | Lead Product Engineer (Full Stack Engine @ RetailReady (YC) | 22 | 1.8 | Stanford University, BS Comp | Verified Dec 14: Verified: Stanford BS CS (Systems) 2020-2024 |
 | A | [Brian Serrata](https://www.linkedin.com/in/brian-d-serrata) | Forward Deployed Engineer @ Rox | 20 | 1.7 | Rice University, BA Computer | About says he is interested in AI/ML, so confirm he does full-stack product work and is no |
 | A | [Nathan Kim](https://www.linkedin.com/in/nathangk) | Software Engineer @ Unify (AI for outbound s | 27 | 2.25 | Stanford University, BS Symb | Degree is Symbolic Systems, not pure CS (CS-adjacent at Stanford) |
 | A | [Cal Wilson](https://www.linkedin.com/in/calwilsn) | Founding Engineer @ Quill AI (YC S23) / Quil | 19 | 1.6 | MIT, BS Computer Science (20 | Self-check: Quill AI is thinly funded ($625K pre-seed), so pedigree rests on MIT CS |
@@ -84,6 +85,7 @@ Last rebuilt 2026-12-14 01:08 UTC. Nothing has been sent to anyone or written to
 | A | [Patrick Foster](https://www.linkedin.com/in/patrickrfoster) | Software Engineer @ Mintlify | 14 | 2.5 | University of Iowa, CS (2021 | Verified Dec 14: Job-hop pattern: Netflix 5 months (Jun-Nov 2024, left to found Invo), Inv |
 | A | [Krish Mehta](https://www.linkedin.com/in/krishthefish) | Founding Engineer, Listen Twins @ Listen Labs | 15 | 2.6 | Caltech (BS CS + Business, E | Verified Dec 14: Verified: SF; founding engineer of the Listen Twins product line at Liste |
 | A | [Travis Senf](https://www.linkedin.com/in/travis-senf-bb3b27168) | Software Engineer @ Salient | 17 | 1.4 | Stanford (BS CS 2024, MS CS/ | Verified Dec 14: Verified: SF Bay Area; SWE at Salient (a16z-backed, $60 |
+| A | [Dominick Hing](https://www.linkedin.com/in/dominickhing) | Software Engineer @ P0 Security | 24 | 4.3 | Stanford University, MS Comp | Verified Dec 14: Verified: Stanford MS CS 2021-2022 |
 
 ## Clarion: new overnight
 
