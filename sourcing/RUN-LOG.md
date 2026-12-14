@@ -206,3 +206,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 2 adds, both A, profiles fetched. Arjun Aggarwal (Lightfield founding engineer 16 mo, a16z Series A; public API/SDK and workflow layer; UMD CS 2025; 1-month Google stint before). Makena Low (Qualified full-stack 4 yrs, Stanford MS CS; now Salesforce 4 mo via acquisition). Batch 21 segment: GTM/CRM/customer-data tooling startups. 19 cuts.
 - Re-checked Cristina Danita, Preethi Muthukumaran, Nathan Kim: all still valid. No removals.
 - Next: Conversion (Salesforce-sync startup) engineers could be recovered with a manual look.
+
+## Run 35 (2026-12-14 08:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 2 adds, profiles fetched. S: Naasir Farooqi (Conversion 28 mo, builds the HubSpot/Salesforce two-way sync per the company blog; Berkeley EECS 2023; ~14-month pre-career gap). Re-evaluated from exclude.txt, where he had been cut only for a blank profile. A: Albert Tian (Slash 24 mo, Series C; ex-founding engineer at Chapters, acq. by Clay; Berkeley EECS 2023). Batch 22 segments: billing/payments API startups and Conversion. 25 cuts.
+- Re-checked Grace Lee (promoted to Senior at Loop), Rishi Vimalendran, Jodie Xiang: all still valid. No removals.
+- Next: Levi Kline (Conversion) borderline, worth a manual look.
