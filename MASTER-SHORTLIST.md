@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 03:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 05:02 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 45 total, 45 new overnight
+- Temper: 46 total, 46 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -87,6 +87,7 @@ Last rebuilt 2026-12-14 03:02 UTC. Nothing has been sent to anyone or written to
 | A | [Travis Senf](https://www.linkedin.com/in/travis-senf-bb3b27168) | Software Engineer @ Salient | 17 | 1.4 | Stanford (BS CS 2024, MS CS/ | Verified Dec 14: Verified: SF Bay Area; SWE at Salient (a16z-backed, $60 |
 | A | [Dominick Hing](https://www.linkedin.com/in/dominickhing) | Software Engineer @ P0 Security | 24 | 4.3 | Stanford University, MS Comp | Verified Dec 14: Verified: Stanford MS CS 2021-2022 |
 | A | [Ammar Safdari](https://www.linkedin.com/in/ammar-safdari-b4b77819b) | AI Solutions Engineer (forward-deployed) @ Skyfire | 19 | 2.4 | University of Michigan, Phys | Verified Dec 14 by direct profile fetch |
+| A | [Ezra Apple](https://www.linkedin.com/in/ezraapple) | Software Engineer @ Replo (YC S21) | 14 | 1.2 | UC Berkeley, EECS 2025 | Verified Dec 14 by direct profile fetch |
 
 ## Clarion: new overnight
 
@@ -338,4 +339,10 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 0 adds. Batch 19 covered Bay Area accounting/finance-ops/procurement/ERP startups (Rillet, Campfire, Numeric, DOSS, Vooma, FleetWorks, Pilot, Puzzle, Digits, Tabs, Zip, Mercoa and others); 21 cuts (under 12 mo, over 5 yrs, NYC, gaps). Closest miss: Kabir Khan (Pilot, unexplained 17-month gap).
 - Re-checked Sohan Kshirsagar, Henry Knoll, Sean Kwan: all still valid. No removals.
 - Next: recheck Rillet/Numeric/Maxima 2026 hires once they pass 12 months; recruiter decision pending on near-misses or relaxing a bar.
+
+## Run 33 (2026-12-14 04:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 1 add. A: Ezra Apple (Replo SWE 14 mo, Berkeley EECS 2025, ex-co-founder Decyphr AI; profile fetched; ~1.2 FT yrs). Batch 20 segment: ex-founders and acqui-hired founding engineers at Seed-C SF startups. 26 cuts (mostly over 5 yrs, under 12 mo, or at scaled employers).
+- Re-checked Brian Serrata, Connor Johnson, Cal Wilson: all still valid. No removals.
+- Next: ex-founders who joined Seed-C startups in 2026 become eligible Q1-Q2 2027.
 
