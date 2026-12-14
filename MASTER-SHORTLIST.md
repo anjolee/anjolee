@@ -1,6 +1,6 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 11:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 13:02 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
 - Temper: 52 total, 52 new overnight
@@ -368,4 +368,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Varick: skipped (pool exhausted).
 - Temper: 2 adds, profiles fetched. Both at Agave (YC W22, Accel-led Series A; read/write connectors into contractors' legacy ERP systems). S: Sebastian Danson (founding engineer 43 mo, McGill CS; confirm visa). A: Aidan Tan (21 mo, Berkeley CS; ~3.5 FT yrs, Personal AI coding during school). Batch 23 segment: construction/field-service/property-ops startups. Levi Kline rejected on manual review (frontend/design only). ~30 cuts.
 - Re-checked Aidan Garde, Cynthia Chen, Rohan D'Souza, Jason Xiong: all still valid. No removals.
+
+## Run 37 (2026-12-14 12:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 0 adds. Batch 24 segment: e-commerce/retail ops startups (Rye, Channel3, Fermat, Gorgias, Skio, Canal, Henry, Firmly, DayDream). One borderline candidate, Tom Kan (Skio 47 mo, U Toronto), cut on self-check: no described work, small seed, no pedigree signal, likely visa transfer. One current Paraform employee skipped. ~19 cuts.
+- Re-checked Bernadette Cheng, Matthew Zhang, Catherine Huang, Katherine Chen: all still valid. No removals.
 
