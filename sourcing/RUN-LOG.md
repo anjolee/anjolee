@@ -227,3 +227,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Varick: skipped (pool exhausted).
 - Temper: 1 add, profile fetched. A: Kaiming Qiu (Federato SWE 35 mo, Waterloo CS 2024; insurance core platform; confirm full-stack scope and visa). Batch 25 segment: HR/payroll/benefits/insurance/legal-ops startups. 26 cuts; Bay Area pool thin (Warp, Crosby, Sixfold, Nayya engineers NYC). Jason Gill (Finch) left for manual review.
 - Re-checked Ashley Jung (now more infra and core product at Domu), Kirthi Kumar, Jesus Meza: all still valid. No removals.
+
+## Run 39 (2026-12-14 16:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 1 add, profile fetched. A: Tarush Govil (Ascend SWE 20 mo, insurance financial-ops platform; prior Cottage first full-stack engineer 14 mo; CMU ECE). Batch 26 segment: Waterloo/CMU/UIUC/GT/Michigan/UT grads at integrations-heavy Seed-C SF startups. 14 cuts; near miss Anson He (Agave, Waterloo 2025, location shows Ontario).
+- Re-checked Carter Sullivan, Achintya Rajan, Brandon Ring, Ernest McCarter: all still valid. No removals.
+- Next: integration-API companies (Finch, Check, Forage, Unified.to, Truework alumni).
