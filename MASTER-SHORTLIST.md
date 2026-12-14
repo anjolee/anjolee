@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 01:12 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 01:18 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 44 total, 44 new overnight
+- Temper: 45 total, 45 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -86,6 +86,7 @@ Last rebuilt 2026-12-14 01:12 UTC. Nothing has been sent to anyone or written to
 | A | [Krish Mehta](https://www.linkedin.com/in/krishthefish) | Founding Engineer, Listen Twins @ Listen Labs | 15 | 2.6 | Caltech (BS CS + Business, E | Verified Dec 14: Verified: SF; founding engineer of the Listen Twins product line at Liste |
 | A | [Travis Senf](https://www.linkedin.com/in/travis-senf-bb3b27168) | Software Engineer @ Salient | 17 | 1.4 | Stanford (BS CS 2024, MS CS/ | Verified Dec 14: Verified: SF Bay Area; SWE at Salient (a16z-backed, $60 |
 | A | [Dominick Hing](https://www.linkedin.com/in/dominickhing) | Software Engineer @ P0 Security | 24 | 4.3 | Stanford University, MS Comp | Verified Dec 14: Verified: Stanford MS CS 2021-2022 |
+| A | [Ammar Safdari](https://www.linkedin.com/in/ammar-safdari-b4b77819b) | AI Solutions Engineer (forward-deployed) @ Skyfire | 19 | 2.4 | University of Michigan, Phys | Verified Dec 14 by direct profile fetch |
 
 ## Clarion: new overnight
 

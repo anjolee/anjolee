@@ -183,3 +183,8 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - 10 sourcing batches (logistics, AI FDE teams, Palantir alumni, YC sweep, vertical AI, school sweep, integrations, yielding cos, VC portfolio, devtools). Every add re-fetched by an independent verifier.
 - Verified adds: 14 (batches 1-4) + 4 (batches 5-7; Yang Zhou dropped as infra-leaning). Temper now 28 strong.
 - Exa ran out of credits ~11:30 UTC. 20 sourced-but-unverified people are parked in sourcing/temper/pending_verify.md; verify after top-up before adding.
+
+## Dec 14 ~03:30 UTC Temper batches 16-18
+- b16 (new yielders) 0 adds; b17 (AI teams 2) 1 add, cut on recheck (Raghav Prasad: Vanta Series D only, no early-stage time); b18 (school sweep 2) 1 add.
+- Added Ammar Safdari (A, Skyfire forward-deployed, verified by direct fetch). Temper now 45.
+- Strict pool is close to exhausted: last three batches yielded 1 verified add.
