@@ -212,3 +212,8 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 2 adds, profiles fetched. S: Naasir Farooqi (Conversion 28 mo, builds the HubSpot/Salesforce two-way sync per the company blog; Berkeley EECS 2023; ~14-month pre-career gap). Re-evaluated from exclude.txt, where he had been cut only for a blank profile. A: Albert Tian (Slash 24 mo, Series C; ex-founding engineer at Chapters, acq. by Clay; Berkeley EECS 2023). Batch 22 segments: billing/payments API startups and Conversion. 25 cuts.
 - Re-checked Grace Lee (promoted to Senior at Loop), Rishi Vimalendran, Jodie Xiang: all still valid. No removals.
 - Next: Levi Kline (Conversion) borderline, worth a manual look.
+
+## Run 36 (2026-12-14 10:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 2 adds, profiles fetched. Both at Agave (YC W22, Accel-led Series A; read/write connectors into contractors' legacy ERP systems). S: Sebastian Danson (founding engineer 43 mo, McGill CS; confirm visa). A: Aidan Tan (21 mo, Berkeley CS; ~3.5 FT yrs, Personal AI coding during school). Batch 23 segment: construction/field-service/property-ops startups. Levi Kline rejected on manual review (frontend/design only). ~30 cuts.
+- Re-checked Aidan Garde, Cynthia Chen, Rohan D'Souza, Jason Xiong: all still valid. No removals.

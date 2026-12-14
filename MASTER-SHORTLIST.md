@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 09:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 11:02 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 50 total, 50 new overnight
+- Temper: 52 total, 52 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -55,6 +55,7 @@ Last rebuilt 2026-12-14 09:02 UTC. Nothing has been sent to anyone or written to
 | S | [Varoon Enjeti](https://www.linkedin.com/in/varoonenjeti) | Software Engineer, Full Stack (Core Plat @ Heliux | 17 | 1.4 | Northwestern BA CS 2025 | Verified Dec 14: Verified: SF; full-stack engineer on core platform at Heliux since Jul 20 |
 | S | [Nolan Krutonog](https://www.linkedin.com/in/nolankrutonog) | Lead Product Engineer (Full Stack Engine @ RetailReady (YC) | 22 | 1.8 | Stanford University, BS Comp | Verified Dec 14: Verified: Stanford BS CS (Systems) 2020-2024 |
 | S | [Naasir Farooqi](https://www.linkedin.com/in/naasir-farooqi) | Engineering @ Conversion (Salesforce/H | 28 | 2.3 | UC Berkeley, BS EECS 2023 (H | Verified Dec 14 by direct profile fetch |
+| S | [Sebastian Danson](https://www.linkedin.com/in/sebastiandanson) | Founding Engineer @ Agave (YC W22) | 43 | 3.6 | McGill University, BS Comput | Verified Dec 14 by direct profile fetch |
 | A | [Brian Serrata](https://www.linkedin.com/in/brian-d-serrata) | Forward Deployed Engineer @ Rox | 20 | 1.7 | Rice University, BA Computer | About says he is interested in AI/ML, so confirm he does full-stack product work and is no |
 | A | [Nathan Kim](https://www.linkedin.com/in/nathangk) | Software Engineer @ Unify (AI for outbound s | 27 | 2.25 | Stanford University, BS Symb | Degree is Symbolic Systems, not pure CS (CS-adjacent at Stanford) |
 | A | [Cal Wilson](https://www.linkedin.com/in/calwilsn) | Founding Engineer @ Quill AI (YC S23) / Quil | 19 | 1.6 | MIT, BS Computer Science (20 | Self-check: Quill AI is thinly funded ($625K pre-seed), so pedigree rests on MIT CS |
@@ -92,6 +93,7 @@ Last rebuilt 2026-12-14 09:02 UTC. Nothing has been sent to anyone or written to
 | A | [Arjun Aggarwal](https://www.linkedin.com/in/arjunaggarwal1) | Founding Engineer @ Lightfield (agentic CRM, | 16 | 1.4 | University of Maryland, BS C | Verified Dec 14 by direct profile fetch |
 | A | [Makena Low](https://www.linkedin.com/in/makenalow) | Senior Member of Technical Staff @ Salesforce (joined via t | 4 | 4.4 | Stanford University, MS Comp | Verified Dec 14 by direct profile fetch |
 | A | [Albert Tian](https://www.linkedin.com/in/albert-tian) | Software Engineer @ Slash (business banking  | 24 | 3.4 | UC Berkeley, BS EECS 2023 | Verified Dec 14 by direct profile fetch |
+| A | [Aidan Tan](https://www.linkedin.com/in/tan-aidan) | Software Engineer @ Agave (YC W22) | 21 | 3.5 | UC Berkeley, BA Computer Sci | Verified Dec 14 by direct profile fetch |
 
 ## Clarion: new overnight
 
@@ -361,4 +363,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 2 adds, profiles fetched. S: Naasir Farooqi (Conversion 28 mo, builds the HubSpot/Salesforce two-way sync per the company blog; Berkeley EECS 2023; ~14-month pre-career gap). Re-evaluated from exclude.txt, where he had been cut only for a blank profile. A: Albert Tian (Slash 24 mo, Series C; ex-founding engineer at Chapters, acq. by Clay; Berkeley EECS 2023). Batch 22 segments: billing/payments API startups and Conversion. 25 cuts.
 - Re-checked Grace Lee (promoted to Senior at Loop), Rishi Vimalendran, Jodie Xiang: all still valid. No removals.
 - Next: Levi Kline (Conversion) borderline, worth a manual look.
+
+## Run 36 (2026-12-14 10:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 2 adds, profiles fetched. Both at Agave (YC W22, Accel-led Series A; read/write connectors into contractors' legacy ERP systems). S: Sebastian Danson (founding engineer 43 mo, McGill CS; confirm visa). A: Aidan Tan (21 mo, Berkeley CS; ~3.5 FT yrs, Personal AI coding during school). Batch 23 segment: construction/field-service/property-ops startups. Levi Kline rejected on manual review (frontend/design only). ~30 cuts.
+- Re-checked Aidan Garde, Cynthia Chen, Rohan D'Souza, Jason Xiong: all still valid. No removals.
 
