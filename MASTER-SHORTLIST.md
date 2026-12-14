@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 05:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 07:02 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 46 total, 46 new overnight
+- Temper: 48 total, 48 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -88,6 +88,8 @@ Last rebuilt 2026-12-14 05:02 UTC. Nothing has been sent to anyone or written to
 | A | [Dominick Hing](https://www.linkedin.com/in/dominickhing) | Software Engineer @ P0 Security | 24 | 4.3 | Stanford University, MS Comp | Verified Dec 14: Verified: Stanford MS CS 2021-2022 |
 | A | [Ammar Safdari](https://www.linkedin.com/in/ammar-safdari-b4b77819b) | AI Solutions Engineer (forward-deployed) @ Skyfire | 19 | 2.4 | University of Michigan, Phys | Verified Dec 14 by direct profile fetch |
 | A | [Ezra Apple](https://www.linkedin.com/in/ezraapple) | Software Engineer @ Replo (YC S21) | 14 | 1.2 | UC Berkeley, EECS 2025 | Verified Dec 14 by direct profile fetch |
+| A | [Arjun Aggarwal](https://www.linkedin.com/in/arjunaggarwal1) | Founding Engineer @ Lightfield (agentic CRM, | 16 | 1.4 | University of Maryland, BS C | Verified Dec 14 by direct profile fetch |
+| A | [Makena Low](https://www.linkedin.com/in/makenalow) | Senior Member of Technical Staff @ Salesforce (joined via t | 4 | 4.4 | Stanford University, MS Comp | Verified Dec 14 by direct profile fetch |
 
 ## Clarion: new overnight
 
@@ -345,4 +347,10 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 1 add. A: Ezra Apple (Replo SWE 14 mo, Berkeley EECS 2025, ex-co-founder Decyphr AI; profile fetched; ~1.2 FT yrs). Batch 20 segment: ex-founders and acqui-hired founding engineers at Seed-C SF startups. 26 cuts (mostly over 5 yrs, under 12 mo, or at scaled employers).
 - Re-checked Brian Serrata, Connor Johnson, Cal Wilson: all still valid. No removals.
 - Next: ex-founders who joined Seed-C startups in 2026 become eligible Q1-Q2 2027.
+
+## Run 34 (2026-12-14 06:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 2 adds, both A, profiles fetched. Arjun Aggarwal (Lightfield founding engineer 16 mo, a16z Series A; public API/SDK and workflow layer; UMD CS 2025; 1-month Google stint before). Makena Low (Qualified full-stack 4 yrs, Stanford MS CS; now Salesforce 4 mo via acquisition). Batch 21 segment: GTM/CRM/customer-data tooling startups. 19 cuts.
+- Re-checked Cristina Danita, Preethi Muthukumaran, Nathan Kim: all still valid. No removals.
+- Next: Conversion (Salesforce-sync startup) engineers could be recovered with a manual look.
 

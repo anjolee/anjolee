@@ -200,3 +200,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 1 add. A: Ezra Apple (Replo SWE 14 mo, Berkeley EECS 2025, ex-co-founder Decyphr AI; profile fetched; ~1.2 FT yrs). Batch 20 segment: ex-founders and acqui-hired founding engineers at Seed-C SF startups. 26 cuts (mostly over 5 yrs, under 12 mo, or at scaled employers).
 - Re-checked Brian Serrata, Connor Johnson, Cal Wilson: all still valid. No removals.
 - Next: ex-founders who joined Seed-C startups in 2026 become eligible Q1-Q2 2027.
+
+## Run 34 (2026-12-14 06:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 2 adds, both A, profiles fetched. Arjun Aggarwal (Lightfield founding engineer 16 mo, a16z Series A; public API/SDK and workflow layer; UMD CS 2025; 1-month Google stint before). Makena Low (Qualified full-stack 4 yrs, Stanford MS CS; now Salesforce 4 mo via acquisition). Batch 21 segment: GTM/CRM/customer-data tooling startups. 19 cuts.
+- Re-checked Cristina Danita, Preethi Muthukumaran, Nathan Kim: all still valid. No removals.
+- Next: Conversion (Salesforce-sync startup) engineers could be recovered with a manual look.
