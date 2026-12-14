@@ -222,3 +222,8 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Varick: skipped (pool exhausted).
 - Temper: 0 adds. Batch 24 segment: e-commerce/retail ops startups (Rye, Channel3, Fermat, Gorgias, Skio, Canal, Henry, Firmly, DayDream). One borderline candidate, Tom Kan (Skio 47 mo, U Toronto), cut on self-check: no described work, small seed, no pedigree signal, likely visa transfer. One current Paraform employee skipped. ~19 cuts.
 - Re-checked Bernadette Cheng, Matthew Zhang, Catherine Huang, Katherine Chen: all still valid. No removals.
+
+## Run 38 (2026-12-14 14:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 1 add, profile fetched. A: Kaiming Qiu (Federato SWE 35 mo, Waterloo CS 2024; insurance core platform; confirm full-stack scope and visa). Batch 25 segment: HR/payroll/benefits/insurance/legal-ops startups. 26 cuts; Bay Area pool thin (Warp, Crosby, Sixfold, Nayya engineers NYC). Jason Gill (Finch) left for manual review.
+- Re-checked Ashley Jung (now more infra and core product at Domu), Kirthi Kumar, Jesus Meza: all still valid. No removals.

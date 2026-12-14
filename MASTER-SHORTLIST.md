@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 13:02 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 15:01 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 52 total, 52 new overnight
+- Temper: 53 total, 53 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -94,6 +94,7 @@ Last rebuilt 2026-12-14 13:02 UTC. Nothing has been sent to anyone or written to
 | A | [Makena Low](https://www.linkedin.com/in/makenalow) | Senior Member of Technical Staff @ Salesforce (joined via t | 4 | 4.4 | Stanford University, MS Comp | Verified Dec 14 by direct profile fetch |
 | A | [Albert Tian](https://www.linkedin.com/in/albert-tian) | Software Engineer @ Slash (business banking  | 24 | 3.4 | UC Berkeley, BS EECS 2023 | Verified Dec 14 by direct profile fetch |
 | A | [Aidan Tan](https://www.linkedin.com/in/tan-aidan) | Software Engineer @ Agave (YC W22) | 21 | 3.5 | UC Berkeley, BA Computer Sci | Verified Dec 14 by direct profile fetch |
+| A | [Kaiming Qiu](https://www.linkedin.com/in/kaiming-qiu-570698172) | Software Engineer @ Federato (AI-native insu | 35 | 2.9 | University of Waterloo, Hono | Verified Dec 14 by direct profile fetch (two Federato co-op terms in 2023, full-time Jan 2 |
 
 ## Clarion: new overnight
 
@@ -373,4 +374,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Varick: skipped (pool exhausted).
 - Temper: 0 adds. Batch 24 segment: e-commerce/retail ops startups (Rye, Channel3, Fermat, Gorgias, Skio, Canal, Henry, Firmly, DayDream). One borderline candidate, Tom Kan (Skio 47 mo, U Toronto), cut on self-check: no described work, small seed, no pedigree signal, likely visa transfer. One current Paraform employee skipped. ~19 cuts.
 - Re-checked Bernadette Cheng, Matthew Zhang, Catherine Huang, Katherine Chen: all still valid. No removals.
+
+## Run 38 (2026-12-14 14:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 1 add, profile fetched. A: Kaiming Qiu (Federato SWE 35 mo, Waterloo CS 2024; insurance core platform; confirm full-stack scope and visa). Batch 25 segment: HR/payroll/benefits/insurance/legal-ops startups. 26 cuts; Bay Area pool thin (Warp, Crosby, Sixfold, Nayya engineers NYC). Jason Gill (Finch) left for manual review.
+- Re-checked Ashley Jung (now more infra and core product at Domu), Kirthi Kumar, Jesus Meza: all still valid. No removals.
 
