@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-14 01:00 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 01:02 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 29 total, 29 new overnight
+- Temper: 38 total, 38 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -71,6 +71,15 @@ Last rebuilt 2026-12-14 01:00 UTC. Nothing has been sent to anyone or written to
 | A | [Brandon Ring](https://www.linkedin.com/in/brandon-ring1) | Founding Engineer @ Cambio | 54 | 2.5 | Stanford, CS (AI) + Manageme | Verified: Verified: founding engineer at Cambio (YC S22; $18M Series A led by Maverick in  |
 | A | [Ernest McCarter](https://www.linkedin.com/in/ernest-mccarter) | Founding Engineer @ General Translation | 25 | 2.3 | Princeton, AB Computer Scien | Verified: Verified: founding engineer at General Translation (SF) since Nov 2024 (25 mo),  |
 | A | [Kenneth Liou](https://www.linkedin.com/in/kenneth-liou) | Founding Forward Deployed Engineer @ Reform (AI agents for op | 17 | 2.4 | Brown CS/Engineering 2024 | Verified Dec 14 (profile fetched) |
+| A | [Tommy Yang](https://www.linkedin.com/in/ty123) | Member of Technical Staff @ Decagon | 12 | 4.3 | Stanford University, BS CS ( | Verified Dec 14: Decagon tenure is exactly 12 months, right at the threshold |
+| A | [Yanchen Ma](https://www.linkedin.com/in/yanchen-ma) | Software Engineer @ Pylon | 18 | 4.3 | University of Toronto, BASc  | Verified Dec 14: UofT EngSci is not on the top-program list, so the pedigree rests on Gem  |
+| A | [Ajay Krishnamurthy](https://www.linkedin.com/in/avkrishnamurthy) | Software Engineer @ Pylon | 16 | 1.3 | Duke University, BS Computer | Verified Dec 14: Junior (~1 |
+| A | [Daniel Fleming](https://www.linkedin.com/in/dannof) | Founding Engineer @ Netic | 35 | 2.7 | MIT, BS Computer Science, 20 | Verified Dec 14: Profile has no stack or project detail |
+| A | [Amanda Yao](https://www.linkedin.com/in/amandaryao) | Software Engineer @ Ampersand | 16 | 1.3 | UC Berkeley, Computer Scienc | Verified Dec 14: Only ~1 |
+| A | [Ollie Elmgren](https://www.linkedin.com/in/ollie-elmgren) | Member of Technical Staff @ Listen Labs | 16 | 4.3 | University of Michigan, BSE  | Verified Dec 14: Stytch work is described as auth and fraud 'infrastructure', so confirm i |
+| A | [Advait Maybhate](https://www.linkedin.com/in/advait-m) | Software Engineer (Agents) @ Warp | 47 | 3.9 | University of Waterloo, BCS  | Verified Dec 14: Warp's client is native Rust, not TS/React/Postgres web full-stack, so he |
+| A | [Mayank Shouche](https://www.linkedin.com/in/mayankshouche) | Founding Backend Engineer @ Mintlify | 32 | 4.4 | UT Austin, BS Electrical & C | Verified Dec 14: Title says backend, so confirm he does full-stack/product work at Mintlif |
+| A | [Patrick Foster](https://www.linkedin.com/in/patrickrfoster) | Software Engineer @ Mintlify | 14 | 2.5 | University of Iowa, CS (2021 | Verified Dec 14: Job-hop pattern: Netflix 5 months (Jun-Nov 2024, left to found Invo), Inv |
 
 ## Clarion: new overnight
 
