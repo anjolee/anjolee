@@ -188,3 +188,9 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - b16 (new yielders) 0 adds; b17 (AI teams 2) 1 add, cut on recheck (Raghav Prasad: Vanta Series D only, no early-stage time); b18 (school sweep 2) 1 add.
 - Added Ammar Safdari (A, Skyfire forward-deployed, verified by direct fetch). Temper now 45.
 - Strict pool is close to exhausted: last three batches yielded 1 verified add.
+
+## Run 32 (2026-12-14 02:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 0 adds. Batch 19 covered Bay Area accounting/finance-ops/procurement/ERP startups (Rillet, Campfire, Numeric, DOSS, Vooma, FleetWorks, Pilot, Puzzle, Digits, Tabs, Zip, Mercoa and others); 21 cuts (under 12 mo, over 5 yrs, NYC, gaps). Closest miss: Kabir Khan (Pilot, unexplained 17-month gap).
+- Re-checked Sohan Kshirsagar, Henry Knoll, Sean Kwan: all still valid. No removals.
+- Next: recheck Rillet/Numeric/Maxima 2026 hires once they pass 12 months; recruiter decision pending on near-misses or relaxing a bar.
