@@ -1,9 +1,9 @@
 # Master shortlist: Varick Senior FDE (SF), Temper FDE (SF), plus paused Clarion FDE and United Accountants (NYC)
 
-Last rebuilt 2026-12-13 11:32 UTC. Nothing has been sent to anyone or written to Paraform.
+Last rebuilt 2026-12-14 01:00 UTC. Nothing has been sent to anyone or written to Paraform.
 
 - Varick: 99 total, 25 new overnight
-- Temper: 28 total, 28 new overnight
+- Temper: 29 total, 29 new overnight
 - Clarion (paused): 117 total, 36 new overnight
 - United Accountants: 4 total, 4 new overnight
 - Removed on re-check: 17
@@ -70,6 +70,7 @@ Last rebuilt 2026-12-13 11:32 UTC. Nothing has been sent to anyone or written to
 | A | [Achintya Rajan](https://linkedin.com/in/achintya-rajan) | Software Engineer @ Maxima (agentic accounti | 14 | 1.2 | UIUC, BS CS & Chemistry (202 | Verified: Verified: SWE at Maxima (agentic accounting close that connects to customers' ER |
 | A | [Brandon Ring](https://www.linkedin.com/in/brandon-ring1) | Founding Engineer @ Cambio | 54 | 2.5 | Stanford, CS (AI) + Manageme | Verified: Verified: founding engineer at Cambio (YC S22; $18M Series A led by Maverick in  |
 | A | [Ernest McCarter](https://www.linkedin.com/in/ernest-mccarter) | Founding Engineer @ General Translation | 25 | 2.3 | Princeton, AB Computer Scien | Verified: Verified: founding engineer at General Translation (SF) since Nov 2024 (25 mo),  |
+| A | [Kenneth Liou](https://www.linkedin.com/in/kenneth-liou) | Founding Forward Deployed Engineer @ Reform (AI agents for op | 17 | 2.4 | Brown CS/Engineering 2024 | Verified Dec 14 (profile fetched) |
 
 ## Clarion: new overnight
 
