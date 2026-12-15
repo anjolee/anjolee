@@ -249,3 +249,8 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Temper: 0 adds. Batch 29 segment: energy/utilities/climate/EV-charging software. One candidate, Archisha M. (Reunion 25 mo, UIUC CS), cut on self-check as a weak fit: thinly funded seed ($2.9M), tax-credit marketplace rather than integrations, Cisco work was frontend prototyping. 22 other cuts. Near misses for a manual look: Lam Nguyen (AmpUp), Alexis Packer (Atrium).
 - Re-checked Mayank Shouche, Patrick Foster: still valid. No removals.
 - Note: last 6 batches yielded ~1 add each; most remaining segments are thin at this bar.
+
+## Run 43 (2026-12-15 00:59 UTC): Temper
+- Varick: skipped (pool exhausted).
+- Temper: 0 adds. Batch 30 segment: compliance/GRC/identity/auth startups. One candidate, Shihab Sarar Ahmed (Delve 14 mo, Rice CS 2025), cut on self-check as weak: blank work description, ~1.2 FT yrs, and the subagent reported (unverified) 2026 fraud allegations around Delve. 28 other cuts. Revisit James Barker (Reform, ex-PropelAuth) after he passes 12 months.
+- Re-checked Krish Mehta, Travis Senf, Aishwarya Sarangu, Varoon Enjeti: all still valid. No removals.
