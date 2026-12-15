@@ -263,3 +263,7 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 ## Run 45 (2026-12-15 04:59 UTC): re-checks only
 - Varick: skipped. Temper: no sourcing (at 55, past target; recent batches empty).
 - Re-checked Ezra Apple, Arjun Aggarwal, Makena Low: unchanged. No removals.
+
+## Run 46 (2026-12-15 06:59 UTC): re-checks only
+- Varick: skipped. Temper: no sourcing (at 55, past target; recent batches empty).
+- Re-checked Naasir Farooqi, Albert Tian, Sebastian Danson: unchanged. No removals.
