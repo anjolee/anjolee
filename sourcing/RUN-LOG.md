@@ -259,3 +259,7 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - Varick: skipped (pool exhausted).
 - Temper: no sourcing this run. Target of 50 reached at 55, and the last three batches (28-30) produced 0 strict-bar adds, so I held off on spending another batch until the recruiter decides on next steps.
 - Re-checked Dominick Hing, Nolan Krutonog, Ammar Safdari: all still valid. No removals.
+
+## Run 45 (2026-12-15 04:59 UTC): re-checks only
+- Varick: skipped. Temper: no sourcing (at 55, past target; recent batches empty).
+- Re-checked Ezra Apple, Arjun Aggarwal, Makena Low: unchanged. No removals.
