@@ -276,6 +276,6 @@ Role cmwtvtbyk00360gl5hltr5p90. Brief at sourcing/temper/brief.md. Clarion and U
 - No sourcing (Temper at 55, past target; Varick exhausted). Runs 48-50 were no-ops.
 - Run 51 re-checked Sohan Kshirsagar, Henry Knoll, Sean Kwan, Dhruv Adha: unchanged. No removals.
 
-## Runs 52-164 (2026-12-15 18:59 to 2026-12-25 02:59 UTC): idle
+## Runs 52-165 (2026-12-15 18:59 to 2026-12-25 04:59 UTC): idle
 - No sourcing (Temper at 55, past target; Varick exhausted). No re-checks needed; every Temper row was re-checked within the last two days. No removals.
 - Run 79 tried to re-check Achintya Rajan, Carter Sullivan, Cristina Danita, but Exa returned 402 (no API credits). Profile re-checks are blocked until Exa is topped up.
